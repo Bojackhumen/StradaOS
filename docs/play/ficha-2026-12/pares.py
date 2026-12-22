@@ -6,23 +6,23 @@ def sub(t,card,top,color): return f'<p style="position:absolute;left:{79+card*W}
 def bg(name,shade): return f'<div class="bg" style="background:url(bg/_{name}.jpg)"></div><div class="sh" style="background:{shade}"></div>'
 def enmarcada(img,r,ratio):
     # pantalla montada en el tablero: cubre por completo el hueco verde de la foto
-    x,y,w,h=r; cx,cy=x+w/2,y+h/2; w2=max(w,h*ratio)+4; h2=w2/ratio
+    x,y,w,h=r; cx,cy=x+w/2,y+h/2; w2=max(w,h*ratio)*1.055; h2=w2/ratio
     return dev(img,cx-w2/2,cy-h2/2,w2,b=15,r=24,cls="in")
 HR=2048/1200; VR=1200/2048
 def build(L):
     t,s=T[L],S[L]; out=[]
-    r=pano("noche",930,540,1110)
+    r=pano("noche",895,540,1110)
     out.append(bg("noche","linear-gradient(#000c 0,#0009 420px,#0000 760px)")
       +h1(t[0],0,120,"#fff")+h1(t[1],1,120,"#fff")
       +enmarcada(f"{L}-h-arco-oscuro",r,HR)+dev(f"{L}-h-nav-cristal",W+65,r[1]+r[3]/2-950/HR/2,950))
-    r=pano("dia",930,540,1110)
+    r=pano("dia",895,540,1110)
     w=930; h=w/HR
     out.append(bg("dia","linear-gradient(#fffd 0,#fff9 420px,#fff0 760px)")
       +h1(t[2],0,120,"#0b0b0d")+h1(t[3],1,120,"#0b0b0d")
       +enmarcada(f"{L}-h-cristal-claro",r,HR)
       +dev(f"{L}-h-mirage-claro",W+75,500,w)+dev(f"{L}-h-mirage-oscuro",W+75,500+h+66,w))
     r=pano("tarde",700,540,1170)
-    out.append(bg("tarde","linear-gradient(#000b 0,#0008 420px,#0000 760px)")
+    out.append(bg("tarde","linear-gradient(#0009 0,#0005 420px,#0000 800px)")
       +h1(t[4],0,120,"#fff")+h1(t[5],1,120,"#fff")+sub(s[0],1,345,"#fff")
       +enmarcada(f"{L}-v-cristal-oscuro",r,VR)+dev(f"{L}-h-obdp",W+65,1130-475/(1536/900),950))
     road=('<svg style="position:absolute;inset:0" width="2160" height="1920" viewBox="0 0 2160 1920" fill="none">'
@@ -43,7 +43,7 @@ def feature(L):
     im[cv2.dilate(m,np.ones((max(3,im.shape[1]//250),)*2))>0]=(8,8,8)
     q=2*490/w; ox,oy=max(0,(x+w/2)*q-2*295),(y+h/2)*q-2*268
     cv2.imwrite(f"{HERE}/bg/_f.jpg",cv2.warpAffine(im,np.float32([[q,0,-ox],[0,q,-oy]]),(2048,1000),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE),[1,95])
-    cx,cy=((x+w/2)*q-ox)/2,268; dw=494
+    cx,cy=((x+w/2)*q-ox)/2,268; dw=506
     return (f'<style>body{{width:1024px!important;height:500px!important}}</style><div class="bg" style="background:url(bg/_f.jpg) 0 0/1024px 500px"></div>'
       '<div class="sh" style="background:linear-gradient(90deg,#0000 48%,#000c 66%)"></div>'
       +dev(f"{L}-h-arco-oscuro",cx-dw/2,cy-dw/HR/2,dw,b=8,r=14,cls="in")
