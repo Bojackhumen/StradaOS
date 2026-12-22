@@ -103,8 +103,9 @@ em.hl{font-style:normal;background:linear-gradient(95deg,var(--a),var(--a2) 60%,
 /* cambio de tema */
 .cambia,.cambia *,.cambia *:before,.cambia *:after{transition:none!important}
 /* copia de lo que se ve en pantalla, ya en el otro tema, que un círculo va descubriendo (celulares y tablets) */
-.copia-r{position:fixed;z-index:999;border-radius:50%;overflow:hidden;pointer-events:none;will-change:transform}
-.copia{position:absolute;overflow:hidden;background:var(--bg);color:var(--t);contain:strict;will-change:transform}.copia *,.copia *:before,.copia *:after{transition:none!important}.copia>main{position:static}
+.copia{position:fixed;z-index:999;left:0;top:0;overflow:hidden;pointer-events:none;background:var(--bg);color:var(--t);contain:strict;will-change:clip-path}
+.copia-r{position:fixed;z-index:999;border-radius:50%;overflow:hidden;pointer-events:none;will-change:transform}.copia-r>.copia{position:absolute;z-index:auto;will-change:transform}
+.copia *,.copia *:before,.copia *:after{transition:none!important}.copia>main{position:static}
 .bic{transition:background .2s,transform .15s}.bic:active{background:var(--cris2);transform:scale(.9)}.bic:focus:not(:focus-visible){outline:0}
 /* volver arriba: el aro muestra cuánto se ha leído */
 .arriba{position:fixed;z-index:41;inset-inline-end:26px;bottom:26px;width:56px;height:56px;border:0;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;color:var(--t);cursor:pointer;background:conic-gradient(var(--a) calc(var(--av,0)*360deg),var(--cris2) 0);box-shadow:0 14px 34px -10px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(24px) scale(.8);transition:opacity .3s,transform .4s cubic-bezier(.2,.9,.2,1.2),visibility 0s .4s}
