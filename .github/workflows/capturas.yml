@@ -40,7 +40,7 @@ jobs:
           MODO: ${{ inputs.modo }}
         with:
           # promo-v (pantallas verticales) en Android 14: el emulador de Android 11 no pasa de 1200 px de alto
-          api-level: ${{ (inputs.modo == 'promo-v' || inputs.modo == 'promo-224-v' || inputs.modo == 'cristal-253') && 34 || 30 }}
+          api-level: ${{ (inputs.modo == 'promo-v' || inputs.modo == 'promo-224-v' || inputs.modo == 'cristal-253' || inputs.modo == 'play') && 34 || 30 }}
           arch: x86_64
           target: default
           disable-animations: false

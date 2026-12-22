@@ -2,6 +2,7 @@
 # Capturas para imágenes de redes y de la página: StradaOS Prueba a doble resolución (2048x1200 = 1024x600 x2),
 # en español e inglés, tema claro y oscuro, con una ciudad de ejemplo (Medellín) y canción de ejemplo.
 [ "$MODO" = cristal-253 ] && exec bash "$(dirname "$0")/capturas-cristal.sh"
+[ "$MODO" = play ] && exec bash "$(dirname "$0")/capturas-play.sh"
 PKG=com.stradaos.launcher.debug
 ACT=$PKG/com.stradaos.launcher.Main
 OUT=capturas; mkdir -p $OUT
