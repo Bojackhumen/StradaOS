@@ -1,0 +1,4 @@
+12-23 10:03:11.448   328   328 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-23 10:03:11.471   328   328 I AndroidRuntime: Using default boot image
+12-23 10:03:11.471   328   328 I AndroidRuntime: Leaving lock profiling enabled
+12-23 10:03:19.938   919   919 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
