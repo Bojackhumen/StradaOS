@@ -23,6 +23,9 @@ rng.addEventListener('input',function(){setP(rng.value)});
 if('IntersectionObserver' in window&&!reduce){var done=false;new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;o.disconnect();var t0=null;
  (function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/2200),v=50+42*Math.sin(p*Math.PI*1.5)*(1-p*.6);setP(p<1?v:50);if(p<1)requestAnimationFrame(f)})(performance.now())}})},{threshold:.5}).observe(ba)}
 
+/* ---- Avisos de error: la tarjeta que se toca pasa al frente ---- */
+var frente=5;$$('#problema .av,#problema .fix').forEach(function(c){c.addEventListener('click',function(){c.style.zIndex=++frente})});
+
 /* ---- Compartir ---- */
 function shareMsg(){return I18N.T('Mira esta app gratis para revivir la pantalla Android del carro:')+' '+SITE}
 function wa(){$('#shWa').href='https://wa.me/?text='+encodeURIComponent(shareMsg())}wa();document.addEventListener('langchange',wa);

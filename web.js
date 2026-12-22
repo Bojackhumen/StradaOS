@@ -17,21 +17,28 @@ function tema(t,e){
   if(D.startViewTransition&&matchMedia('(hover:hover) and (pointer:fine)').matches&&innerWidth>900){
     var vt=D.startViewTransition(f);vt.finished.then(function(){cor=0},function(){cor=0});
     vt.ready.then(function(){op.pseudoElement='::view-transition-new(root)';R.animate(cir,op)}).catch(function(){});return}
-  /* Celulares y tablets: el mismo círculo, pero con una copia propia de lo que se ve. Samsung Internet aplasta las «fotos» de startViewTransition. */
-  var c;if(window.Vivo)Vivo.quieto=true;
-  function fin(){f();if(window.Vivo)Vivo.quieto=false;requestAnimationFrame(function(){requestAnimationFrame(function(){if(c)c.remove();cor=0})})}
-  try{c=copiar(t)}catch(_){c=null;fin();return}
-  requestAnimationFrame(function(){requestAnimationFrame(function(){c.style.visibility='';c.animate(cir,op).onfinish=fin})})}
+  /* Celulares y tablets: el mismo círculo, pero con una copia propia de lo que se ve (Samsung Internet aplasta las «fotos» de
+     startViewTransition). No se anima clip-path, que en algunos navegadores se redibuja en el procesador: el marco redondo crece con
+     transform y lo de adentro se encoge al revés, así que la página se ve quieta y todo lo mueve la GPU. Lo demás se congela mientras tanto. */
+  var c,q=[];if(window.Vivo)Vivo.quieto=true;
+  if(D.getAnimations)q=D.getAnimations().filter(function(a){return a.animationName&&a.playState==='running'});q.forEach(function(a){a.pause()});
+  function fin(){f();requestAnimationFrame(function(){requestAnimationFrame(function(){if(c)c.remove();q.forEach(function(a){try{if(a.effect&&a.effect.target.isConnected)a.play()}catch(_){}});if(window.Vivo)Vivo.quieto=false;cor=0})})}
+  try{c=copiar(t,x,y,r)}catch(_){c=null;fin();return}
+  var N=120,ka=[],kb=[],k;for(k=0;k<=N;k++){var u=k/N,e1=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,z=Math.max(.012,e1);ka.push({transform:'scale('+z+')'});kb.push({transform:'scale('+1/z+')'})}
+  /* primero se dibuja, casi transparente, para que el arranque no espere a la GPU */
+  c.style.opacity='.004';c.style.visibility='';
+  var n=0;(function ya(){if(++n<4)return requestAnimationFrame(ya);c.style.opacity='';var o={duration:620,fill:'both'};c.firstChild.animate(kb,o);c.animate(ka,o).onfinish=fin})()}
 /* copia, en el tema t, solo de las partes de la página que están en pantalla, cada una en su mismo sitio */
-function copiar(t){
-  var o=D.createElement('div'),w=R.clientWidth,h=innerHeight,ma=D.createElement('main'),par=[];
-  o.className='copia';o.setAttribute('data-tema',t);o.setAttribute('aria-hidden','true');o.style.cssText='visibility:hidden;width:'+w+'px;height:'+h+'px';
+function copiar(t,x,y,r){
+  var g=D.createElement('div'),o=D.createElement('div'),w=R.clientWidth,h=innerHeight,ma=D.createElement('main'),par=[];
+  g.className='copia-r';g.setAttribute('aria-hidden','true');g.style.cssText='visibility:hidden;left:'+(x-r)+'px;top:'+(y-r)+'px;width:'+2*r+'px;height:'+2*r+'px';
+  o.className='copia';o.setAttribute('data-tema',t);o.style.cssText='left:'+(r-x)+'px;top:'+(r-y)+'px;width:'+w+'px;height:'+h+'px;transform-origin:'+x+'px '+y+'px';g.appendChild(o);
   function pon1(n,donde){var q=n.getBoundingClientRect(),cs=getComputedStyle(n);if(q.bottom<-60||q.top>h+60||!q.height||cs.visibility==='hidden')return;
     var k=n.cloneNode(true),s=k.style;s.position='absolute';s.margin='0';s.left=q.left+'px';s.right='auto';s.top=q.top+'px';s.bottom='auto';s.width=q.width+'px';s.height=q.height+'px';if(cs.position==='fixed')s.transform='none';s.zIndex=cs.zIndex;donde.appendChild(k);par.push([n,k])}
   var m0=$('body>main');if(m0){[].forEach.call(m0.children,function(n){pon1(n,ma)});o.appendChild(ma)}
-  [].forEach.call(D.body.children,function(n){if(n!==m0&&!/^(SCRIPT|STYLE|MAIN)$/.test(n.tagName))pon1(n,o)});
+  [].forEach.call(D.body.children,function(n){if(n!==m0&&n!==g&&!/^(SCRIPT|STYLE|MAIN)$/.test(n.tagName))pon1(n,o)});
   $$('img',o).forEach(function(i){i.loading='eager';i.decoding='sync'});
-  D.body.appendChild(o);
+  D.body.appendChild(g);
   par.forEach(function(p){
     /* un margen que se salía del bloque ya no se sale en la copia: se corrige con el primer hijo */
     var h1=p[0].firstElementChild,h2=p[1].firstElementChild,dy=h1&&h2?h1.getBoundingClientRect().top-h2.getBoundingClientRect().top:0;if(Math.abs(dy)>.4&&Math.abs(dy)<140)p[1].style.top=(parseFloat(p[1].style.top)+dy)+'px';
@@ -43,9 +50,9 @@ function copiar(t){
     /* las animaciones siguen en el mismo punto que en la página */
     if(p[0].getAnimations){var id=function(x,l,r0){var e=x.effect;return(e.target===r0?-1:l.indexOf(e.target))+'|'+(e.pseudoElement||'')+'|'+x.animationName},M={};
       p[0].getAnimations({subtree:true}).forEach(function(x){if(x.animationName)M[id(x,a,p[0])]=x.currentTime});
-      p[1].getAnimations({subtree:true}).forEach(function(x){if(!x.animationName)return;var c0=M[id(x,b,p[1])];if(c0!=null)x.currentTime=c0})}});
+      p[1].getAnimations({subtree:true}).forEach(function(x){if(!x.animationName)return;var c0=M[id(x,b,p[1])];x.pause();if(c0!=null)x.currentTime=c0})}});
   if(window.Vivo)Vivo.viste(o,t);
-  return o}
+  return g}
 $$('[data-sol]').forEach(function(b){b.addEventListener('click',function(e){tema(R.getAttribute('data-tema')==='claro'?'oscuro':'claro',e)})});
 /* menú del celular */
 var mb=$('.menu-b'),mm=$('.menu-m');if(mb&&mm){var ab=function(o){mm.classList.toggle('on',o);mb.setAttribute('aria-expanded',o)};mb.addEventListener('click',function(e){e.stopPropagation();ab(!mm.classList.contains('on'))});D.addEventListener('click',function(e){if(!mm.contains(e.target)||e.target.closest('a'))ab(false)});D.addEventListener('keydown',function(e){if(e.key==='Escape')ab(false)})}
