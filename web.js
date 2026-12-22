@@ -20,7 +20,7 @@ function tema(t,e){
   /* Celulares y tablets: el mismo círculo, pero con una copia propia de lo que se ve (Samsung Internet aplasta las «fotos» de startViewTransition).
      Hay dos formas de moverlo y NO son intercambiables (probado por Andrés en su celular, 22 dic. 2026):
      · Chrome y los demás: circulo(), con clip-path. Con transform, Chrome deja la pantalla vacía unos 100 ms al terminar.
-     · Samsung Internet: circuloSamsung(), solo con transform. Con clip-path va a tirones. */
+     · Samsung Internet: circuloSamsung(), solo con transform, y la copia se quita de golpe. Con clip-path, o con un desvanecido al final, va a tirones. */
   /SamsungBrowser/i.test(navigator.userAgent)?circuloSamsung():circulo();
   function circulo(){
   var c;if(window.Vivo)Vivo.quieto=true;
@@ -31,11 +31,7 @@ function tema(t,e){
   /* el marco redondo crece con transform y lo de adentro se encoge al revés: la página se ve quieta y todo lo mueve la GPU. Lo demás se congela. */
   var c,q=[];if(window.Vivo)Vivo.quieto=true;
   if(D.getAnimations)q=D.getAnimations().filter(function(a){return a.animationName&&a.playState==='running'});q.forEach(function(a){a.pause()});
-  function suelta(){if(!cor)return;removeEventListener('scroll',suelta);if(c)c.remove();q.forEach(function(a){try{if(a.effect&&a.effect.target.isConnected)a.play()}catch(_){}});if(window.Vivo)Vivo.quieto=false;cor=0}
-  /* El navegador no pinta lo que está tapado: si se quita la copia de golpe, la página de abajo sale un instante sin textos. Por eso la copia queda
-     primero casi opaca (ya no «tapa» y la página se pinta debajo) y después se desvanece. Si la persona desliza, se quita de una vez. */
-  function fin(){f();if(!c)return suelta();c.style.opacity='.99';addEventListener('scroll',suelta,{passive:true});
-    setTimeout(function(){if(!cor)return;c.animate([{opacity:.99},{opacity:0}],{duration:160,easing:'ease-in',fill:'forwards'}).onfinish=suelta},220)}
+  function fin(){f();requestAnimationFrame(function(){requestAnimationFrame(function(){if(c)c.remove();q.forEach(function(a){try{if(a.effect&&a.effect.target.isConnected)a.play()}catch(_){}});if(window.Vivo)Vivo.quieto=false;cor=0})})}
   try{c=copiar(t,x,y,r)}catch(_){c=null;fin();return}
   var N=120,ka=[],kb=[],k;for(k=0;k<=N;k++){var u=k/N,e1=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,z=Math.max(.012,e1);ka.push({transform:'scale('+z+')'});kb.push({transform:'scale('+1/z+')'})}
   /* primero se dibuja, casi transparente, para que el arranque no espere a la GPU */
