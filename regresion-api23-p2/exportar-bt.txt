@@ -1,0 +1,82 @@
+archivo: apps-bluetooth-20261223-0452.zip
+Archive:  /tmp/exp.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    10916  2026-12-23 04:52   info.txt
+   699655  2026-12-23 04:52   com.android.music/Music.apk
+   655852  2026-12-23 04:52   com.android.music/x86_Music.odex
+    58334  2026-12-23 04:52   com.android.providers.media/MediaProvider.apk
+   500204  2026-12-23 04:52   com.android.providers.media/x86_MediaProvider.odex
+  4133697  2026-12-23 04:52   com.android.dialer/Dialer.apk
+  4887020  2026-12-23 04:52   com.android.dialer/x86_Dialer.odex
+   126117  2026-12-23 04:52   com.android.providers.telephony/TelephonyProvider.apk
+   508396  2026-12-23 04:52   com.android.providers.telephony/x86_TelephonyProvider.odex
+   204893  2026-12-23 04:52   com.android.server.telecom/Telecom.apk
+   782828  2026-12-23 04:52   com.android.server.telecom/x86_Telecom.odex
+  1812522  2026-12-23 04:52   com.android.phone/TeleService.apk
+  2699756  2026-12-23 04:52   com.android.phone/x86_TeleService.odex
+   119125  2026-12-23 04:52   com.android.soundrecorder/SoundRecorder.apk
+    66028  2026-12-23 04:52   com.android.soundrecorder/x86_SoundRecorder.odex
+      782  2026-12-23 04:52   final.txt
+---------                     -------
+ 17266125                     16 files
+StradaOS · exportación de apps de Bluetooth (#79)
+Equipo: unknown / Android SDK built for x86 / generic_x86 / sdk_phone_x86 / placa unknown / hw ranchu
+Android: 6.0 (API 23) sdk_phone_x86-userdebug 6.0 MASTER 4174734 test-keys
+Fingerprint: Android/sdk_phone_x86/generic_x86:6.0/MASTER/4174734:userdebug/test-keys
+
+■ Music · com.android.music
+  versión 6.0-4174734 (23) · /system/app/Music/Music.apk
+  activity com.android.music.MusicBrowserActivity (exported)
+  activity com.android.music.MediaPlaybackActivity (exported)
+  activity com.android.music.AudioPreview (exported)
+  activity com.android.music.ArtistAlbumBrowserActivity
+  activity com.android.music.AlbumBrowserActivity
+  activity com.android.music.NowPlayingActivity
+  activity com.android.music.TrackBrowserActivity
+  activity com.android.music.QueryBrowserActivity (exported)
+  activity com.android.music.PlaylistBrowserActivity (exported)
+  activity com.android.music.PlaylistShortcutActivity (exported)
+  activity com.android.music.VideoBrowserActivity
+  activity com.android.music.MediaPickerActivity
+  activity com.android.music.MusicPicker (exported)
+  activity com.android.music.CreatePlaylist
+  activity com.android.music.RenamePlaylist
+  activity com.android.music.WeekSelector
+  activity com.android.music.DeleteItems
+  activity com.android.music.ScanningProgress
+  service  com.android.music.MediaPlaybackService
+  receiver com.android.music.MediaButtonIntentReceiver (exported)
+  receiver com.android.music.MediaAppWidgetProvider (exported)
+
+■ Media Storage · com.android.providers.media
+  versión 6.0-4174734 (800) · /system/priv-app/MediaProvider/MediaProvider.apk
+  activity com.android.providers.media.RingtonePickerActivity (exported)
+  service  com.android.providers.media.MediaScannerService (exported)
+  service  com.android.providers.media.MtpService
+  receiver com.android.providers.media.MediaUpgradeReceiver (exported)
+  receiver com.android.providers.media.MediaScannerReceiver (exported)
+  receiver com.android.providers.media.MtpReceiver (exported)
+  provider com.android.providers.media.MediaProvider auth=media
+  provider com.android.providers.media.MediaDocumentsProvider auth=com.android.providers.media.documents
+
+■ Phone · com.android.dialer
+  versión 6.0-4174734 (23) · /system/priv-app/Dialer/Dialer.apk
+  activity com.android.dialer.DialtactsActivity (exported)
+  activity com.android.dialer.settings.DialerSettingsActivity
+  activity com.android.dialer.calllog.CallLogActivity
+  activity com.android.dialer.CallDetailActivity (exported)
+  activity com.android.contacts.common.test.FragmentTestActivity
+  activity com.android.dialer.DialtactsActivity (exported)
+  activity com.android.dialer.RecentCallsListActivity (exported)
+  activity com.android.dialer.activities.CallLogActivity (exported)
+  activity com.android.contacts.common.list.AccountFilterActivity
+  activity com.android.contacts.common.list.CustomContactListFilterActivity
+  activity com.android.contacts.common.activity.RequestImportVCardPermissionsActivity
+  activity com.android.contacts.common.vcard.ImportVCardActivity
+  activity com.android.contacts.common.vcard.NfcImportVCardActivity
+  activity com.android.contacts.common.vcard.CancelActivity
+  activity com.android.contacts.common.vcard.SelectAccountActivity
+  activity com.android.contacts.common.vcard.ExportVCardActivity
+  activity com.android.incallui.InCallActivity
+  service  com.android.contacts.common.vcard.VCardService

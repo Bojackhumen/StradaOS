@@ -1,0 +1,3 @@
+--------- beginning of /dev/log/system
+--------- beginning of /dev/log/main
+W/StradaVias( 2583): tesela 7061,6310 ERROR java.lang.Exception: HTTP 502

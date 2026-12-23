@@ -1,0 +1,45 @@
+2026-12-23 04:53:27 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: conectado Celular de prueba (prueba) con control táctil
+
+2026-12-23 04:53:27 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: control táctil listo
+
+2026-12-23 04:53:27 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: giro normal
+
+2026-12-23 04:54:06 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: la pantalla no alcanza (prueba), se piden 24 cuadros por segundo
+
+2026-12-23 04:54:32 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: giro horizontal
+
+2026-12-23 04:54:41 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: la pantalla va al día, se suben a 30 cuadros por segundo
+
+2026-12-23 04:54:41 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: giro normal
+
+2026-12-23 04:54:43 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: giro sin permiso en el celular
+
+2026-12-23 04:54:50 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: giro normal
+
+2026-12-23 04:55:10 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: control táctil sin activar en el celular
+
+2026-12-23 04:55:20 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: control táctil no disponible en este celular
+
+2026-12-23 04:55:26 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: control táctil listo
+
+2026-12-23 05:00:49 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Link: fin de sesión java.io.EOFException
+
+2026-12-23 05:13:22 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Acceso bloqueado: java.lang.SecurityException: Permission Denial: starting Intent { flg=0x34000000 cmp=com.falso.fabrica/.InternaActivity } from ProcessRecord{96757fa0 2592:com.stradaos.launcher.debug/u0a10051} (pid=2592, uid=10051) not exported from uid 10052
+
+2026-12-23 05:13:27 · v2.55.1-prueba · Android 4.2.2 (API 17) · unknown Android SDK built for x86
+Acceso bloqueado: java.lang.SecurityException: Permission Denial: starting Intent { flg=0x34000000 cmp=com.falso.fabrica/.ConPermisoActivity } from ProcessRecord{96757fa0 2592:com.stradaos.launcher.debug/u0a10051} (pid=2592, uid=10051) requires com.falso.fabrica.SOLO_FABRICA
+

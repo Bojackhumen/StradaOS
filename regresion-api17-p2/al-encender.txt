@@ -1,0 +1,3 @@
+I/StradaBt( 2583): Al encender: ▶ a com.android.settings
+I/StradaBt( 2583): Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+I/StradaBt( 2583): Al encender: vuelta al inicio

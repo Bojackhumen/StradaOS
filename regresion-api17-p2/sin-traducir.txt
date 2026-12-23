@@ -1,0 +1,650 @@
+ar	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ar	2.55.1-prueba
+ar	68/215 s · canción nueva
+ar	Al encender: vuelta al inicio
+ar	Al encender: ▶ a com.android.settings
+ar	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+ar	Android 4.2.2 (API 17)
+ar	Android Auto
+ar	Android Auto: Cancion de prueba
+ar	Bluetooth
+ar	Calles que cruzan: —
+ar	Cancion de prueba
+ar	Canción de prueba — StradaOS
+ar	CarPlay
+ar	Carátula de internet: apagada
+ar	Cuadros por segundo en movimiento (2D): 28
+ar	Esri رمادي داكن
+ar	Memoria del mapa: 11 de 40 MB · repetidas: 0
+ar	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+ar	OpenStreetMap
+ar	OpenTopoMap
+ar	Pantalla FYT (com.syu.bt): no aplica
+ar	StradaOS
+ar	Vista: 2D · teselas en el último cuadro: 16
+ar	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ar	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ar	com.stradaos.launcher.debug
+ar	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ar	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+ar	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ar	mph
+ar	آخر خطأ: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ar	— / Bluetooth
+ar	• Esri رمادي داكن: لم يُجرَّب
+ar	• OpenStreetMap: لم يُجرَّب
+ar	• OpenTopoMap: لم يُجرَّب
+de	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+de	2.55.1-prueba
+de	68/215 s · canción nueva
+de	Al encender: vuelta al inicio
+de	Al encender: ▶ a com.android.settings
+de	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+de	Anbieter: OSM Frankreich
+de	Android 4.2.2 (API 17)
+de	Android Auto
+de	Android Auto: Cancion de prueba
+de	Bluetooth
+de	Calles que cruzan: —
+de	Cancion de prueba
+de	Canción de prueba — StradaOS
+de	CarPlay
+de	Carátula de internet: apagada
+de	Cuadros por segundo en movimiento (2D): 30
+de	Deutsch
+de	Esri dunkelgrau
+de	Fehler in Folge: 0
+de	GPS des Geräts: an · Netzwerkortung: aus
+de	Getestete Quellen:
+de	Heruntergeladene Kacheln: 16 · im Cache: 16
+de	Keine
+de	Letzter Fehler: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+de	Letztes Signal: vor 0 s
+de	Live-Verkehr: inaktiv
+de	Memoria del mapa: 11 de 40 MB · repetidas: 0
+de	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+de	OSM Deutschland
+de	OSM Frankreich
+de	OSM Humanitär
+de	Offline-Karte: keine
+de	OpenStreetMap
+de	OpenTopoMap
+de	Pantalla FYT (com.syu.bt): no aplica
+de	Position: 4.65330, -74.08360
+de	Satelliten: das GPS hat noch keine gemeldet
+de	Standortberechtigung: ja
+de	StradaOS
+de	Suche seit 13 min
+de	TLS bereit (TLSv1.2), 118 Wurzeln
+de	Tatsächlich
+de	Vista: 2D · teselas en el último cuadro: 16
+de	Zoom: 17
+de	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+de	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+de	com.stradaos.launcher.debug
+de	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+de	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+de	github.com/lordnordic-debug/StradaOS\nstradaos.org
+de	inkompatible Verschlüsselung
+de	mph
+de	nicht getestet
+de	— / Bluetooth
+de	• Esri dunkelgrau: nicht getestet
+de	• OSM Deutschland: inkompatible Verschlüsselung
+de	• OSM Frankreich: OK
+de	• OSM Humanitär: nicht getestet
+de	• OpenStreetMap: nicht getestet
+de	• OpenTopoMap: nicht getestet
+en	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+en	2.55.1-prueba
+en	68/215 s · canción nueva
+en	Al encender: vuelta al inicio
+en	Al encender: ▶ a com.android.settings
+en	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+en	Android 4.2.2 (API 17)
+en	Android Auto
+en	Android Auto: Cancion de prueba
+en	Bluetooth
+en	Calles que cruzan: —
+en	Cancion de prueba
+en	Canción de prueba — StradaOS
+en	CarPlay
+en	Carátula de internet: apagada
+en	Cuadros por segundo en movimiento (2D): 28
+en	English
+en	Errors in a row: 0
+en	Esri dark gray
+en	Head unit GPS: on · network location: off
+en	Last error: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+en	Last signal: 0 s ago
+en	Live traffic: inactive
+en	Location permission: yes
+en	Memoria del mapa: 11 de 40 MB · repetidas: 0
+en	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+en	None
+en	OSM France
+en	OSM Germany
+en	OSM Humanitarian
+en	Offline map: none
+en	OpenStreetMap
+en	OpenTopoMap
+en	Pantalla FYT (com.syu.bt): no aplica
+en	Position: 4.65330, -74.08360
+en	Provider: OSM France
+en	Satellites: the GPS hasn't reported any
+en	Searching for 11 min
+en	Sources tried:
+en	StradaOS
+en	TLS ready (TLSv1.2), 118 roots
+en	Tiles downloaded: 16 · cached: 16
+en	Vista: 2D · teselas en el último cuadro: 16
+en	Zoom: 17
+en	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+en	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+en	com.stradaos.launcher.debug
+en	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+en	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+en	github.com/lordnordic-debug/StradaOS\nstradaos.org
+en	incompatible encryption
+en	mph
+en	not tried
+en	— / Bluetooth
+en	• Esri dark gray: not tried
+en	• OSM France: OK
+en	• OSM Germany: incompatible encryption
+en	• OSM Humanitarian: not tried
+en	• OpenStreetMap: not tried
+en	• OpenTopoMap: not tried
+fr	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+fr	2.55.1-prueba
+fr	68/215 s · canción nueva
+fr	Al encender: vuelta al inicio
+fr	Al encender: ▶ a com.android.settings
+fr	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+fr	Android 4.2.2 (API 17)
+fr	Android Auto
+fr	Android Auto: Cancion de prueba
+fr	Aucune
+fr	Autorisation de position : oui
+fr	Bluetooth
+fr	Calles que cruzan: —
+fr	Cancion de prueba
+fr	Canción de prueba — StradaOS
+fr	CarPlay
+fr	Carte hors ligne : aucune
+fr	Carátula de internet: apagada
+fr	Cuadros por segundo en movimiento (2D): 28
+fr	Dernier signal : il y a 0 s
+fr	Dernière erreur : [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+fr	Erreurs consécutives : 0
+fr	Esri gris foncé
+fr	Esri gris foncé 
+fr	Fournisseur : OSM France
+fr	Français
+fr	GPS de l'appareil : activé · position par le réseau : désactivée
+fr	Memoria del mapa: 11 de 40 MB · repetidas: 0
+fr	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+fr	OSM Allemagne
+fr	OSM Allemagne 
+fr	OSM France
+fr	OSM France 
+fr	OSM Humanitaire
+fr	OSM Humanitaire 
+fr	OpenStreetMap
+fr	OpenStreetMap 
+fr	OpenTopoMap
+fr	OpenTopoMap 
+fr	Pantalla FYT (com.syu.bt): no aplica
+fr	Position : 4.65330, -74.08360
+fr	Recherche depuis 16 min
+fr	Réel
+fr	Satellites : le GPS n'en a signalé aucun
+fr	Sources testées :
+fr	StradaOS
+fr	TLS prêt (TLSv1.2), 118 racines
+fr	Trafic en direct : inactif
+fr	Tuiles téléchargées : 16 · en cache : 16
+fr	Vista: 2D · teselas en el último cuadro: 16
+fr	Zoom : 17
+fr	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+fr	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+fr	chiffrement non compatible
+fr	com.stradaos.launcher.debug
+fr	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+fr	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+fr	github.com/lordnordic-debug/StradaOS\nstradaos.org
+fr	mph
+fr	non testée
+fr	— / Bluetooth
+hu	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+hu	18 perce keres
+hu	2.55.1-prueba
+hu	68/215 s · canción nueva
+hu	Al encender: vuelta al inicio
+hu	Al encender: ▶ a com.android.settings
+hu	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+hu	Android 4.2.2 (API 17)
+hu	Android Auto
+hu	Android Auto: Cancion de prueba
+hu	Bluetooth
+hu	Calles que cruzan: —
+hu	Cancion de prueba
+hu	Canción de prueba — StradaOS
+hu	CarPlay
+hu	Carátula de internet: apagada
+hu	Cuadros por segundo en movimiento (2D): 28
+hu	Egymás utáni hibák: 0
+hu	Esri sötétszürke
+hu	Fejegység GPS: be · hálózati hely: ki
+hu	Helymeghatározási engedély: igen
+hu	Kipróbált források:
+hu	Letöltött csempék: 16 · gyorsítótárban: 16
+hu	Magyar
+hu	Memoria del mapa: 11 de 40 MB · repetidas: 0
+hu	Műholdak: a GPS még egyet sem jelzett
+hu	Nagyítás: 17
+hu	Nincs
+hu	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+hu	OSM Franciaország
+hu	OSM Humanitárius
+hu	OSM Németország
+hu	Offline térkép: nincs
+hu	OpenStreetMap
+hu	OpenTopoMap
+hu	Pantalla FYT (com.syu.bt): no aplica
+hu	Pozíció: 4.65330, -74.08360
+hu	StradaOS
+hu	Szolgáltató: OSM Franciaország
+hu	TLS kész (TLSv1.2), 118 gyökér
+hu	Utolsó hiba: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+hu	Utolsó jel: 0 mp-e
+hu	Valós
+hu	Vista: 2D · teselas en el último cuadro: 16
+hu	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+hu	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+hu	com.stradaos.launcher.debug
+hu	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+hu	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+hu	github.com/lordnordic-debug/StradaOS\nstradaos.org
+hu	mph
+hu	nem kipróbált
+hu	nem kompatibilis titkosítás
+hu	Élő forgalom: inaktív
+hu	— / Bluetooth
+hu	• Esri sötétszürke: nem kipróbált
+hu	• OSM Franciaország: OK
+hu	• OSM Humanitárius: nem kipróbált
+hu	• OSM Németország: nem kompatibilis titkosítás
+hu	• OpenStreetMap: nem kipróbált
+hu	• OpenTopoMap: nem kipróbált
+it	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+it	2.55.1-prueba
+it	68/215 s · canción nueva
+it	Al encender: vuelta al inicio
+it	Al encender: ▶ a com.android.settings
+it	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+it	Android 4.2.2 (API 17)
+it	Android Auto
+it	Android Auto: Cancion de prueba
+it	Bluetooth
+it	Calles que cruzan: —
+it	Cancion de prueba
+it	Canción de prueba — StradaOS
+it	CarPlay
+it	Carátula de internet: apagada
+it	Cuadros por segundo en movimiento (2D): 27
+it	Errori consecutivi: 0
+it	Esri grigio scuro
+it	Fonti provate:
+it	Fornitore: OSM Francia
+it	GPS del dispositivo: acceso · posizione da rete: spenta
+it	In ricerca da 13 min
+it	Italiano
+it	Mappa offline: nessuno
+it	Memoria del mapa: 11 de 40 MB · repetidas: 0
+it	Nessuna
+it	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+it	OSM Germania
+it	OSM Umanitario
+it	OpenStreetMap
+it	OpenTopoMap
+it	Pantalla FYT (com.syu.bt): no aplica
+it	Permesso di posizione: sì
+it	Posizione: 4.65330, -74.08360
+it	Reale
+it	Satelliti: il GPS non ne ha segnalato nessuno
+it	StradaOS
+it	TLS pronto (TLSv1.2), 118 radici
+it	Tessere scaricate: 16 · in cache: 16
+it	Traffico in tempo reale: inattivo
+it	Ultimo errore: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+it	Ultimo segnale: 0 s fa
+it	Vista: 2D · teselas en el último cuadro: 16
+it	Zoom: 17
+it	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+it	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+it	com.stradaos.launcher.debug
+it	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+it	crittografia non compatibile
+it	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+it	github.com/lordnordic-debug/StradaOS\nstradaos.org
+it	mph
+it	non provata
+it	— / Bluetooth
+it	• Esri grigio scuro: non provata
+it	• OSM Francia: OK
+it	• OSM Germania: crittografia non compatibile
+it	• OSM Umanitario: non provata
+it	• OpenStreetMap: non provata
+it	• OpenTopoMap: non provata
+ms	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ms	2.55.1-prueba
+ms	68/215 s · canción nueva
+ms	Al encender: vuelta al inicio
+ms	Al encender: ▶ a com.android.settings
+ms	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+ms	Android 4.2.2 (API 17)
+ms	Android Auto
+ms	Android Auto: Cancion de prueba
+ms	Bluetooth
+ms	Calles que cruzan: —
+ms	Cancion de prueba
+ms	Canción de prueba — StradaOS
+ms	CarPlay
+ms	Carátula de internet: apagada
+ms	Cuadros por segundo en movimiento (2D): 29
+ms	Esri kelabu gelap
+ms	GPS unit: hidup · lokasi rangkaian: mati
+ms	Isyarat terakhir: 0 s lalu
+ms	Jubin dimuat turun: 16 · dalam cache: 16
+ms	Kebenaran lokasi: ya
+ms	Kedudukan: 4.65330, -74.08360
+ms	Melayu
+ms	Memoria del mapa: 11 de 40 MB · repetidas: 0
+ms	Mencari sejak 14 min
+ms	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+ms	OSM Jerman
+ms	OSM Kemanusiaan
+ms	OSM Perancis
+ms	OpenStreetMap
+ms	OpenTopoMap
+ms	Pantalla FYT (com.syu.bt): no aplica
+ms	Pembekal: OSM Perancis
+ms	Peta luar talian: tiada
+ms	Ralat berturut-turut: 0
+ms	Ralat terakhir: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ms	Satelit: GPS belum melaporkan sebarang satelit
+ms	Sebenar
+ms	StradaOS
+ms	Sumber dicuba:
+ms	TLS sedia (TLSv1.2), 118 akar
+ms	Tiada
+ms	Trafik langsung: tidak aktif
+ms	Vista: 2D · teselas en el último cuadro: 16
+ms	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ms	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ms	belum dicuba
+ms	com.stradaos.launcher.debug
+ms	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ms	enkripsi tidak serasi
+ms	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+ms	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ms	mph
+ms	— / Bluetooth
+ms	• Esri kelabu gelap: belum dicuba
+ms	• OSM Jerman: enkripsi tidak serasi
+ms	• OSM Kemanusiaan: belum dicuba
+ms	• OSM Perancis: OK
+ms	• OpenStreetMap: belum dicuba
+ms	• OpenTopoMap: belum dicuba
+pl	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+pl	2.55.1-prueba
+pl	68/215 s · canción nueva
+pl	Al encender: vuelta al inicio
+pl	Al encender: ▶ a com.android.settings
+pl	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+pl	Android 4.2.2 (API 17)
+pl	Android Auto
+pl	Android Auto: Cancion de prueba
+pl	Bluetooth
+pl	Brak
+pl	Calles que cruzan: —
+pl	Cancion de prueba
+pl	Canción de prueba — StradaOS
+pl	CarPlay
+pl	Carátula de internet: apagada
+pl	Cuadros por segundo en movimiento (2D): 26
+pl	Dostawca: OSM Francja
+pl	Esri ciemnoszary
+pl	GPS jednostki głównej: włączone · lokalizacja na podstawie sieci: wyłączone
+pl	Kolejne błędy: 0
+pl	Mapa offline: brak
+pl	Memoria del mapa: 11 de 40 MB · repetidas: 0
+pl	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+pl	OSM Francja
+pl	OSM Humanitarian
+pl	OSM Niemcy
+pl	OpenStreetMap
+pl	OpenTopoMap
+pl	Ostatni błąd: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+pl	Ostatni sygnał: 0 s temu
+pl	Pantalla FYT (com.syu.bt): no aplica
+pl	Pobrane kafelki: 16 · w pamięci podręcznej: 16
+pl	Polski
+pl	Powiększenie: 17
+pl	Pozycja: 4.65330, -74.08360
+pl	Ruch na żywo: nieaktywny
+pl	Rzeczywisty
+pl	Satelity: GPS nie zgłosił jeszcze żadnego
+pl	Sprawdzone źródła:
+pl	StradaOS
+pl	TLS gotowe (TLSv1.2), 118 certyfikatów głównych
+pl	Uprawnienie do lokalizacji: tak
+pl	Vista: 2D · teselas en el último cuadro: 16
+pl	Wyszukiwanie trwa 18 min
+pl	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+pl	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+pl	com.stradaos.launcher.debug
+pl	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+pl	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+pl	github.com/lordnordic-debug/StradaOS\nstradaos.org
+pl	incompatible encryption
+pl	mph
+pl	nie sprawdzono
+pl	— / Bluetooth
+pl	• Esri ciemnoszary: nie sprawdzono
+pl	• OSM Francja: OK
+pl	• OSM Humanitarian: nie sprawdzono
+pl	• OSM Niemcy: incompatible encryption
+pl	• OpenStreetMap: nie sprawdzono
+pl	• OpenTopoMap: nie sprawdzono
+pt	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+pt	2.55.1-prueba
+pt	68/215 s · canción nueva
+pt	Al encender: vuelta al inicio
+pt	Al encender: ▶ a com.android.settings
+pt	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+pt	Android 4.2.2 (API 17)
+pt	Android Auto
+pt	Android Auto: Cancion de prueba
+pt	Blocos baixados: 16 · em cache: 16
+pt	Bluetooth
+pt	Calles que cruzan: —
+pt	Cancion de prueba
+pt	Canción de prueba — StradaOS
+pt	CarPlay
+pt	Carátula de internet: apagada
+pt	Cuadros por segundo en movimiento (2D): 29
+pt	Erros seguidos: 0
+pt	Esri cinza escuro
+pt	Fontes testadas:
+pt	GPS do aparelho: ligado · localização por rede: desligada
+pt	Mapa offline: nenhum
+pt	Memoria del mapa: 11 de 40 MB · repetidas: 0
+pt	Nenhum
+pt	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+pt	OSM Alemanha
+pt	OSM França
+pt	OSM Humanitário
+pt	OpenStreetMap
+pt	OpenTopoMap
+pt	Pantalla FYT (com.syu.bt): no aplica
+pt	Permissão de localização: sim
+pt	Português
+pt	Posição: 4.65330, -74.08360
+pt	Procurando há 12 min
+pt	Provedor: OSM França
+pt	Satélites: o GPS não informou nenhum
+pt	StradaOS
+pt	TLS pronto (TLSv1.2), 118 raízes
+pt	Trânsito ao vivo: inativo
+pt	Vista: 2D · teselas en el último cuadro: 16
+pt	Zoom: 17
+pt	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+pt	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+pt	com.stradaos.launcher.debug
+pt	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+pt	criptografia incompatível
+pt	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+pt	github.com/lordnordic-debug/StradaOS\nstradaos.org
+pt	mph
+pt	não testada
+pt	Último erro: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+pt	Último sinal: há 0 s
+pt	— / Bluetooth
+pt	• Esri cinza escuro: não testada
+pt	• OSM Alemanha: criptografia incompatível
+pt	• OSM França: OK
+pt	• OSM Humanitário: não testada
+pt	• OpenStreetMap: não testada
+pt	• OpenTopoMap: não testada
+ru	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ru	2.55.1-prueba
+ru	68/215 s · canción nueva
+ru	Al encender: vuelta al inicio
+ru	Al encender: ▶ a com.android.settings
+ru	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+ru	Android 4.2.2 (API 17)
+ru	Android Auto
+ru	Android Auto: Cancion de prueba
+ru	Bluetooth
+ru	Calles que cruzan: —
+ru	Cancion de prueba
+ru	Canción de prueba — StradaOS
+ru	CarPlay
+ru	Carátula de internet: apagada
+ru	Cuadros por segundo en movimiento (2D): 24
+ru	Esri тёмно-серая
+ru	Memoria del mapa: 11 de 40 MB · repetidas: 0
+ru	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+ru	OpenStreetMap
+ru	OpenTopoMap
+ru	Pantalla FYT (com.syu.bt): no aplica
+ru	StradaOS
+ru	Vista: 2D · teselas en el último cuadro: 16
+ru	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ru	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ru	com.stradaos.launcher.debug
+ru	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+ru	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+ru	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ru	mph
+ru	Последняя ошибка: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+ru	— / Bluetooth
+ru	• Esri тёмно-серая: не проверялось
+ru	• OpenStreetMap: не проверялось
+ru	• OpenTopoMap: не проверялось
+tr	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+tr	16 dk'dır arıyor
+tr	2.55.1-prueba
+tr	68/215 s · canción nueva
+tr	Al encender: vuelta al inicio
+tr	Al encender: ▶ a com.android.settings
+tr	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+tr	Android 4.2.2 (API 17)
+tr	Android Auto
+tr	Android Auto: Cancion de prueba
+tr	Bluetooth
+tr	Calles que cruzan: —
+tr	Cancion de prueba
+tr	Canción de prueba — StradaOS
+tr	Canlı trafik: etkin değil
+tr	CarPlay
+tr	Carátula de internet: apagada
+tr	Cihaz GPS'i: açık · ağ konumu: kapalı
+tr	Cuadros por segundo en movimiento (2D): 28
+tr	Denenen kaynaklar:
+tr	Esri koyu gri
+tr	Hiçbiri
+tr	Konum izni: evet
+tr	Konum: 4.65330, -74.08360
+tr	Memoria del mapa: 11 de 40 MB · repetidas: 0
+tr	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+tr	OSM Almanya
+tr	OSM Fransa
+tr	OSM İnsani
+tr	OpenStreetMap
+tr	OpenTopoMap
+tr	Pantalla FYT (com.syu.bt): no aplica
+tr	Sağlayıcı: OSM Fransa
+tr	Son hata: [OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+tr	Son sinyal: 0 sn önce
+tr	StradaOS
+tr	TLS hazır (TLSv1.2), 118 kök
+tr	Uydular: GPS henüz hiçbirini bildirmedi
+tr	Vista: 2D · teselas en el último cuadro: 16
+tr	Yakınlaştırma: 17
+tr	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+tr	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+tr	com.stradaos.launcher.debug
+tr	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+tr	denenmedi
+tr	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+tr	github.com/lordnordic-debug/StradaOS\nstradaos.org
+tr	mph
+tr	Çevrimdışı harita: hiçbiri
+tr	Üst üste hatalar: 0
+tr	İndirilen döşemeler: 16 · önbellekte: 16
+tr	şifreleme desteklenmiyor
+tr	— / Bluetooth
+tr	• Esri koyu gri: denenmedi
+tr	• OSM Almanya: şifreleme desteklenmiyor
+tr	• OSM Fransa: OK
+tr	• OSM İnsani: denenmedi
+tr	• OpenStreetMap: denenmedi
+tr	• OpenTopoMap: denenmedi
+zh	  com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+zh	2.55.1-prueba
+zh	68/215 s · canción nueva
+zh	Al encender: vuelta al inicio
+zh	Al encender: ▶ a com.android.settings
+zh	Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+zh	Android 4.2.2 (API 17)
+zh	Android Auto
+zh	Android Auto: Cancion de prueba
+zh	Bluetooth
+zh	Calles que cruzan: —
+zh	Cancion de prueba
+zh	Canción de prueba — StradaOS
+zh	CarPlay
+zh	Carátula de internet: apagada
+zh	Cuadros por segundo en movimiento (2D): 31
+zh	Memoria del mapa: 11 de 40 MB · repetidas: 0
+zh	Nombre de la calle: sin consultar todavía · consultas: 0 · se ve: nada
+zh	OpenStreetMap
+zh	OpenTopoMap
+zh	Pantalla FYT (com.syu.bt): no aplica
+zh	StradaOS
+zh	Vista: 2D · teselas en el último cuadro: 16
+zh	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+zh	[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error
+zh	com.stradaos.launcher.debug
+zh	com.zjinnova.zlink: 04:55:00 · status=CONNECTED
+zh	error:14077410:SSL routines:SSL23_GET_SERVER_HELLO:sslv3 alert handshake failure (external/openssl/ssl/s23_clnt.c:741 0x87e8f5e1:0x00000000)
+zh	github.com/lordnordic-debug/StradaOS\nstradaos.org
+zh	mph
+zh	— / Bluetooth
+zh	• Esri 深灰：未尝试
+zh	• OpenStreetMap：未尝试
+zh	• OpenTopoMap：未尝试
+zh	上次错误：[OSM Alemania] javax.net.ssl.SSLHandshakeException: javax.net.ssl.SSLProtocolException: SSL handshake aborted: ssl=0xb8f22100: Failure in SSL library, usually a protocol error

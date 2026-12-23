@@ -1,0 +1,4 @@
+--------- beginning of /dev/log/system
+--------- beginning of /dev/log/main
+W/StradaVias( 1975): tesela 7061,6310 ok maps.mail.ru · 315 KB · 9948 ms · vías 418 (con límite 168) · radares 0 · pasos a nivel 3 · reductores 6 · peajes 0 · bocas de túnel 0 · más cercana: vía 1158816069 límite 0 km/h
+W/StradaVias( 1975): guardada y leída: vías 418 · puntos 9 · 33 KB

@@ -1,0 +1,17 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app de fábrica falsa: /tmp/fabrica.apk
+/tmp/fabrica.apk: 1 file pushed, 0 skipped. 223.1 MB/s (12701 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/fabrica.apk
+Success
+BIEN | abre Bluetooth: Bluetooth (pantalla): bien;crea BluetoothMusicActivity;frente BluetoothMusicActivity;
+BIEN | abre Radio con Bluetooth abierto: Radio (pantalla): bien;crea RadioActivity;frente RadioActivity;
+BIEN | vuelve a Bluetooth sin crearlo otra vez: Bluetooth (pantalla): bien;frente BluetoothMusicActivity;
+BIEN | pantalla no exportada: avisa: Interna (pantalla): El fabricante no deja abrir esta pantalla desde otra app. Prueba con otra pantalla de la misma app;
+BIEN | pantalla con permiso: avisa: Permiso (pantalla): El fabricante no deja abrir esta pantalla desde otra app. Prueba con otra pantalla de la misma app;
+BIEN | acceso creado por otra app: Luces (intent): bien;crea MacroActivity;frente MacroActivity macro=Luces;
+BIEN | app desinstalada: avisa: Radio (pantalla): Ese acceso ya no existe: la app cambió o se desinstaló;

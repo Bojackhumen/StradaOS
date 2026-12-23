@@ -1,0 +1,46 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa de Z-Link: /tmp/zlink-falso.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 54 ms
+sonido real del emulador: VISTO «Música del celular»
+sonido forzado: VISTO «Música del celular»
+en pausa: VISTO «Música del celular»
+Z-Link cerrada (debe decir NO): NO se ve «Música del celular»
+--------- beginning of main
+12-23 04:54:47.661  5045  5045 I ZLINKFALSO: com.falso.zlink: sesión activa
+12-23 04:54:47.691  5045  5063 I ZLINKFALSO: sonido: 3
+12-23 04:55:25.685  5045  5045 I ZLINKFALSO: com.falso.zlink: tecla 87
+12-23 04:55:28.948  5045  5045 I ZLINKFALSO: com.falso.zlink: tecla 88
+12-23 04:55:32.326  5045  5045 I ZLINKFALSO: com.falso.zlink: tecla 85
+12-23 04:55:43.910  5045  5045 I ZLINKFALSO: fin
+12-23 04:56:11.456  5403  5403 I ZLINKFALSO: com.falso.musica: sesión activa
+12-23 04:56:11.496  5403  5420 I ZLINKFALSO: sonido: 3
+12-23 04:56:16.532  5432  5432 I ZLINKFALSO: com.falso.vieja: sesión activa
+12-23 04:56:21.417  5453  5453 I ZLINKFALSO: == modo 0 ==
+12-23 04:56:30.765  5403  5403 I ZLINKFALSO: com.falso.musica: tecla 87
+12-23 04:56:40.091  5542  5542 I ZLINKFALSO: == modo 1 ==
+12-23 04:56:49.462  5432  5432 I ZLINKFALSO: com.falso.vieja: control siguiente
+12-23 04:57:02.269  5432  5432 I ZLINKFALSO: fin
+12-23 04:57:02.338  5403  5403 I ZLINKFALSO: fin
+12-23 04:57:14.924  5727  5727 I ZLINKFALSO: com.falso.pantalla: sesión activa
+12-23 04:57:35.134  5727  5727 I ZLINKFALSO: com.falso.pantalla: control siguiente
+12-23 04:57:38.471  5727  5727 I ZLINKFALSO: com.falso.pantalla: control anterior
+12-23 04:57:41.825  5727  5727 I ZLINKFALSO: com.falso.pantalla: control pausa
+12-23 04:57:45.131  5727  5727 I ZLINKFALSO: com.falso.pantalla: control play
+12-23 04:58:13.484  5727  5727 I ZLINKFALSO: com.falso.pantalla: ignora siguiente
+12-23 04:58:15.488  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 87
+12-23 04:58:27.148  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 87
+12-23 04:58:30.498  5727  5727 I ZLINKFALSO: com.falso.pantalla: ignora pausa
+12-23 04:58:32.503  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 127
+12-23 04:58:42.198  5727  5727 I ZLINKFALSO: com.falso.pantalla: ignora siguiente
+12-23 04:58:44.204  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 87
+12-23 04:58:48.584  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 127
+12-23 04:58:53.917  5727  5727 I ZLINKFALSO: com.falso.pantalla: tecla 126
+12-23 04:59:07.884  5727  5727 I ZLINKFALSO: fin
