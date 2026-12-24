@@ -1,0 +1,11 @@
+apps: com.google.android.deskclock y com.google.android.calendar (de com.google.android.deskclock com.google.android.calendar com.android.contacts com.android.settings)
+FALLA | a-1-dos (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | a-2-toques (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+toques recibidos en a: 0 de 3
+FALLA | b3-orden (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | b4-orden (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | v1-vertical (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | v2-vertical-sin-1 (deben verse: 2) · app1 bien pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | v3-vertical-dos (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+FALLA | v4-horizontal (deben verse: 12) · app1 mal pedido[] está[| ] · app2 mal pedido[] está[| ] | 
+BIEN: 0 · FALLA: 8

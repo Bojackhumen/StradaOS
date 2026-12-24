@@ -1,0 +1,248 @@
+--------- beginning of main
+12-24 22:59:35.408 I/DOSV    ( 3818): Google sdk_gphone64_x86_64 · Android 14 (API 34) · 1280×720 a 200 dpi
+12-24 22:59:35.408 I/DOSV    ( 3818): ventanas libres del fabricante: false · enable_freeform_support: 1 · force_resizable_activities: 1 · flotan: false
+12-24 22:59:35.408 I/DOSV    ( 3818): sdk_gphone64_x86_64-userdebug 14 UE1A.230829.050 12077443 dev-keys
+12-24 22:59:35.408 I/DOSV    ( 3818): Halo, prueba técnica r4
+12-24 22:59:35.408 I/DOSV    ( 3818): — guía, paso 0
+12-24 22:59:35.415 I/DOSV    ( 3818): onStart
+12-24 22:59:35.460 I/DOSV    ( 3818): al frente true
+12-24 22:59:36.465 I/DOSV    ( 3818): pantalla 1280×720, StradaOS 1280×720
+12-24 22:59:37.166 I/DOSV    ( 3818): btn ver1 80 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn dos 358 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn lado 498 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn orden 638 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn toque 778 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn mas 918 674
+12-24 22:59:37.166 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 22:59:37.167 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 22:59:37.167 I/DOSV    ( 3818): btn si 100 126
+--------- beginning of system
+12-24 22:59:52.553 E/ActivityManager(  514): Unable to freeze binder for 3494: -11
+12-24 23:00:00.981 I/DOSV    ( 3818): estado | 1=no  2=no  ocupado=false arriba=true
+12-24 23:00:01.364 I/DOSV    ( 3818): estado | 1=no  2=no  ocupado=false arriba=true
+12-24 23:00:02.478 I/DOSV    ( 3818): estado | 1=no  2=no  ocupado=true arriba=true
+12-24 23:00:03.290 I/DOSV    ( 3818): abrir app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:03.314 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:00:03.321 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:00:03.321 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:00:03.321 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:00:03.322 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:00:03.322 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:00:03.322 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:00:03.322 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:00:03.323 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:00:03.323 I/DOSV    ( 3818): btn si 1193 89
+12-24 23:00:03.325 I/DOSV    ( 3818): al frente false
+12-24 23:00:04.795 I/StradaVentana( 3818): marcas 8 y 10 (5 ms)
+12-24 23:00:04.796 I/DOSV    ( 3818): app 1: ventana nueva 9-9
+12-24 23:00:04.851 I/DOSV    ( 3818): abrir app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:00:06.460 I/StradaVentana( 3818): marcas 11 y 13 (75 ms)
+12-24 23:00:06.460 I/DOSV    ( 3818): app 2: ventana nueva 12-12
+12-24 23:00:06.464 I/DOSV    ( 3818): listo en 3988 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:00:10.788 I/DOSV    ( 3818): toque 1 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:00:11.874 I/DOSV    ( 3818): toque 2 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:00:13.022 I/DOSV    ( 3818): toque 3 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:00:20.629 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:20.629 I/DOSV    ( 3818): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=false
+12-24 23:00:20.631 I/DOSV    ( 3818): al frente true
+12-24 23:00:20.633 I/DOSV    ( 3818): al frente false
+12-24 23:00:20.701 I/DOSV    ( 3818): al frente true
+12-24 23:00:20.980 I/DOSV    ( 3818): escondidas a los 411 ms
+12-24 23:00:21.523 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,30][781,278]
+12-24 23:00:21.696 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [22,334][781,590]
+12-24 23:00:21.698 I/DOSV    ( 3818): al frente false
+12-24 23:00:21.709 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:00:21.709 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:00:21.710 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:00:21.710 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:00:21.710 I/DOSV    ( 3818): btn si 910 184
+12-24 23:00:21.857 I/DOSV    ( 3818): listo en 1287 ms | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=false arriba=false
+12-24 23:00:25.677 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:25.677 I/DOSV    ( 3818): estado | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=true arriba=false
+12-24 23:00:25.717 I/DOSV    ( 3818): al frente true
+12-24 23:00:25.719 I/DOSV    ( 3818): al frente false
+12-24 23:00:25.938 I/DOSV    ( 3818): al frente true
+12-24 23:00:26.049 I/DOSV    ( 3818): escondidas a los 507 ms
+12-24 23:00:26.570 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,213][626,620]
+12-24 23:00:26.770 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [654,213][1258,620]
+12-24 23:00:26.771 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:00:26.771 I/DOSV    ( 3818): btn si 1193 89
+12-24 23:00:26.772 I/DOSV    ( 3818): al frente false
+12-24 23:00:26.931 I/DOSV    ( 3818): listo en 1388 ms | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=false arriba=false
+12-24 23:00:31.103 I/DOSV    ( 3818): pantalla 720×1280, StradaOS 720×1280
+12-24 23:00:31.360 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:31.608 I/DOSV    ( 3818): al frente true
+12-24 23:00:31.710 I/DOSV    ( 3818): escondidas a los 493 ms
+12-24 23:00:31.918 I/DOSV    ( 3818): btn ver1 49 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn elegir1 126 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn dos 203 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn lado 280 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn orden 357 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn toque 435 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn mas 513 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn elegir2 591 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn ver2 669 1264
+12-24 23:00:31.918 I/DOSV    ( 3818): btn si 100 185
+12-24 23:00:32.219 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,378][698,744]
+12-24 23:00:32.397 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [22,799][698,1180]
+12-24 23:00:32.399 I/DOSV    ( 3818): al frente false
+12-24 23:00:32.463 I/DOSV    ( 3818): btn ver1 49 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn elegir1 126 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn dos 203 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn lado 280 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn orden 357 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn toque 435 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn mas 513 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn elegir2 591 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn ver2 669 1234
+12-24 23:00:32.463 I/DOSV    ( 3818): btn si 100 155
+12-24 23:00:32.558 I/DOSV    ( 3818): listo en 1340 ms | 1=a la vista [22,378][698,744] 2=a la vista [22,799][698,1180] ocupado=false arriba=false
+12-24 23:00:42.818 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:42.818 I/DOSV    ( 3818): estado | 1=a la vista [22,378][698,744] 2=a la vista [22,799][698,1180] ocupado=true arriba=false
+12-24 23:00:42.838 I/DOSV    ( 3818): al frente true
+12-24 23:00:42.839 I/DOSV    ( 3818): al frente false
+12-24 23:00:42.884 I/DOSV    ( 3818): al frente true
+12-24 23:00:43.169 I/DOSV    ( 3818): escondidas a los 388 ms
+12-24 23:00:43.676 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,378][698,744]
+12-24 23:00:43.844 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [22,799][698,1180]
+12-24 23:00:43.846 I/DOSV    ( 3818): al frente false
+12-24 23:00:43.872 I/DOSV    ( 3818): btn ver1 49 1234
+12-24 23:00:43.872 I/DOSV    ( 3818): btn elegir1 126 1234
+12-24 23:00:43.872 I/DOSV    ( 3818): btn dos 203 1234
+12-24 23:00:43.872 I/DOSV    ( 3818): btn lado 280 1234
+12-24 23:00:43.872 I/DOSV    ( 3818): btn orden 357 1234
+12-24 23:00:43.872 I/DOSV    ( 3818): btn toque 435 1234
+12-24 23:00:43.873 I/DOSV    ( 3818): btn mas 513 1234
+12-24 23:00:43.873 I/DOSV    ( 3818): btn elegir2 591 1234
+12-24 23:00:43.873 I/DOSV    ( 3818): btn ver2 669 1234
+12-24 23:00:43.873 I/DOSV    ( 3818): btn si 100 155
+12-24 23:00:44.004 I/DOSV    ( 3818): listo en 1222 ms | 1=a la vista [22,378][698,744] 2=a la vista [22,799][698,1180] ocupado=false arriba=false
+12-24 23:00:47.458 I/DOSV    ( 3818): ocultar app 1
+12-24 23:00:47.479 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:47.479 I/DOSV    ( 3818): estado | 1=a la vista [22,378][698,744] 2=a la vista [22,799][698,1180] ocupado=true arriba=false
+12-24 23:00:47.497 I/DOSV    ( 3818): al frente true
+12-24 23:00:47.503 I/DOSV    ( 3818): al frente false
+12-24 23:00:47.540 I/DOSV    ( 3818): al frente true
+12-24 23:00:47.830 I/DOSV    ( 3818): escondidas a los 372 ms
+12-24 23:00:48.340 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [22,714][698,1180]
+12-24 23:00:48.361 I/DOSV    ( 3818): al frente false
+12-24 23:00:48.501 I/DOSV    ( 3818): listo en 1044 ms | 1=no  2=a la vista [22,714][698,1180] ocupado=false arriba=false
+12-24 23:00:48.533 I/DOSV    ( 3818): btn ver1 49 1234
+12-24 23:00:48.533 I/DOSV    ( 3818): btn elegir1 126 1234
+12-24 23:00:48.533 I/DOSV    ( 3818): btn dos 203 1234
+12-24 23:00:48.533 I/DOSV    ( 3818): btn lado 280 1234
+12-24 23:00:48.534 I/DOSV    ( 3818): btn orden 357 1234
+12-24 23:00:48.534 I/DOSV    ( 3818): btn toque 435 1234
+12-24 23:00:48.534 I/DOSV    ( 3818): btn mas 513 1234
+12-24 23:00:48.535 I/DOSV    ( 3818): btn elegir2 591 1234
+12-24 23:00:48.535 I/DOSV    ( 3818): btn ver2 669 1234
+12-24 23:00:48.535 I/DOSV    ( 3818): btn si 100 155
+12-24 23:00:51.103 I/DOSV    ( 3818): mostrar app 1
+12-24 23:00:51.153 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:51.153 I/DOSV    ( 3818): estado | 1=no  2=a la vista [22,714][698,1180] ocupado=true arriba=false
+12-24 23:00:51.181 I/DOSV    ( 3818): al frente true
+12-24 23:00:51.197 I/DOSV    ( 3818): al frente false
+12-24 23:00:51.236 I/DOSV    ( 3818): al frente true
+12-24 23:00:51.503 I/DOSV    ( 3818): escondidas a los 400 ms
+12-24 23:00:52.034 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,378][698,744]
+12-24 23:00:52.204 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [22,799][698,1180]
+12-24 23:00:52.217 I/DOSV    ( 3818): al frente false
+12-24 23:00:52.218 I/DOSV    ( 3818): btn ver1 49 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn elegir1 126 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn dos 203 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn lado 280 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn orden 357 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn toque 435 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn mas 513 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn elegir2 591 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn ver2 669 1234
+12-24 23:00:52.218 I/DOSV    ( 3818): btn si 100 155
+12-24 23:00:52.427 I/DOSV    ( 3818): listo en 1324 ms | 1=a la vista [22,378][698,744] 2=a la vista [22,799][698,1180] ocupado=false arriba=false
+12-24 23:00:56.141 I/DOSV    ( 3818): pantalla 1280×720, StradaOS 1280×720
+12-24 23:00:56.235 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:00:56.309 I/DOSV    ( 3818): al frente true
+12-24 23:00:56.309 I/DOSV    ( 3818): al frente false
+12-24 23:00:56.421 I/DOSV    ( 3818): al frente true
+12-24 23:00:56.585 I/DOSV    ( 3818): escondidas a los 443 ms
+12-24 23:00:56.842 I/DOSV    ( 3818): btn ver1 80 704
+12-24 23:00:56.842 I/DOSV    ( 3818): btn elegir1 219 704
+12-24 23:00:56.842 I/DOSV    ( 3818): btn dos 358 704
+12-24 23:00:56.842 I/DOSV    ( 3818): btn lado 498 704
+12-24 23:00:56.842 I/DOSV    ( 3818): btn orden 638 704
+12-24 23:00:56.842 I/DOSV    ( 3818): btn toque 778 704
+12-24 23:00:56.843 I/DOSV    ( 3818): btn mas 918 704
+12-24 23:00:56.843 I/DOSV    ( 3818): btn elegir2 1058 704
+12-24 23:00:56.843 I/DOSV    ( 3818): btn ver2 1198 704
+12-24 23:00:56.843 I/DOSV    ( 3818): btn si 1193 119
+12-24 23:00:57.155 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,213][626,620]
+12-24 23:00:57.288 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:00:57.288 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:00:57.289 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:00:57.289 I/DOSV    ( 3818): btn si 1193 89
+12-24 23:00:57.388 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [654,213][1258,620]
+12-24 23:00:57.389 I/DOSV    ( 3818): al frente false
+12-24 23:00:57.552 I/DOSV    ( 3818): listo en 1410 ms | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=false arriba=false
+12-24 23:01:07.997 I/DOSV    ( 3818): esconder (esquina)
+12-24 23:01:07.997 I/DOSV    ( 3818): estado | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=true arriba=false
+12-24 23:01:08.034 I/DOSV    ( 3818): al frente true
+12-24 23:01:08.034 I/DOSV    ( 3818): al frente false
+12-24 23:01:08.069 I/DOSV    ( 3818): al frente true
+12-24 23:01:08.371 I/DOSV    ( 3818): escondidas a los 387 ms
+12-24 23:01:08.868 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,213][626,620]
+12-24 23:01:09.042 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [654,213][1258,620]
+12-24 23:01:09.048 I/DOSV    ( 3818): al frente false
+12-24 23:01:09.073 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:01:09.073 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:01:09.073 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:01:09.073 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:01:09.073 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:01:09.073 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:01:09.074 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:01:09.074 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:01:09.074 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:01:09.074 I/DOSV    ( 3818): btn si 1193 89
+12-24 23:01:09.202 I/DOSV    ( 3818): listo en 1218 ms | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=false arriba=false
+12-24 23:01:18.504 I/DOSV    ( 3818): estado | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=false arriba=false
+12-24 23:01:19.554 I/DOSV    ( 3818): esconder (completa detrás)
+12-24 23:01:19.555 I/DOSV    ( 3818): estado | 1=a la vista [22,213][626,620] 2=a la vista [654,213][1258,620] ocupado=true arriba=false
+12-24 23:01:19.618 I/DOSV    ( 3818): al frente true
+12-24 23:01:19.618 I/DOSV    ( 3818): al frente false
+12-24 23:01:19.675 I/DOSV    ( 3818): al frente true
+12-24 23:01:19.905 I/DOSV    ( 3818): escondidas a los 361 ms
+12-24 23:01:20.407 I/DOSV    ( 3818): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:01:20.582 I/DOSV    ( 3818): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:20.583 I/DOSV    ( 3818): al frente false
+12-24 23:01:20.606 I/DOSV    ( 3818): btn ver1 80 674
+12-24 23:01:20.606 I/DOSV    ( 3818): btn elegir1 219 674
+12-24 23:01:20.606 I/DOSV    ( 3818): btn dos 358 674
+12-24 23:01:20.606 I/DOSV    ( 3818): btn lado 498 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn orden 638 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn toque 778 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn mas 918 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn elegir2 1058 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn ver2 1198 674
+12-24 23:01:20.607 I/DOSV    ( 3818): btn si 1193 89
+12-24 23:01:20.743 I/DOSV    ( 3818): listo en 1199 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:01:24.077 I/DOSV    ( 3818): toque 4 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:01:25.108 I/DOSV    ( 3818): toque 5 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false
+12-24 23:01:26.139 I/DOSV    ( 3818): toque 6 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=false

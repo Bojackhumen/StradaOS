@@ -1,0 +1,452 @@
+--------- beginning of main
+--------- beginning of system
+12-24 22:59:29.191 I/DOSV    ( 4284): Google AOSP on IA Emulator · Android 9 (API 28) · 1280×720 a 200 dpi
+12-24 22:59:29.191 I/DOSV    ( 4284): ventanas libres del fabricante: false · enable_freeform_support: 1 · force_resizable_activities: 1 · flotan: false
+12-24 22:59:29.191 I/DOSV    ( 4284): sdk_gphone_x86_arm-userdebug 9 PSR1.180720.122 6736742 dev-keys
+12-24 22:59:29.191 I/DOSV    ( 4284): Halo, prueba técnica r4
+12-24 22:59:29.191 I/DOSV    ( 4284): — guía, paso 0
+12-24 22:59:29.196 I/DOSV    ( 4284): onStart
+12-24 22:59:29.280 I/DOSV    ( 4284): pantalla 1280×720, StradaOS 1280×720
+12-24 22:59:29.982 I/DOSV    ( 4284): btn ver1 80 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn dos 358 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn lado 498 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn orden 638 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn toque 778 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn mas 918 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 22:59:29.983 I/DOSV    ( 4284): btn si 100 126
+12-24 22:59:54.629 I/DOSV    ( 4284): estado | 1=no  2=no  ocupado=false arriba=true
+12-24 22:59:54.799 I/DOSV    ( 4284): estado | 1=no  2=no  ocupado=false arriba=true
+12-24 22:59:55.843 I/DOSV    ( 4284): estado | 1=no  2=no  ocupado=true arriba=true
+12-24 22:59:56.398 I/DOSV    ( 4284): abrir app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 22:59:56.543 I/DOSV    ( 4284): btn ver1 80 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn dos 358 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn lado 498 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn orden 638 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn toque 778 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn mas 918 674
+12-24 22:59:56.543 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 22:59:56.545 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 22:59:56.545 I/DOSV    ( 4284): btn si 1193 89
+12-24 22:59:58.051 I/StradaVentana( 4284): marcas 4 y 6 (150 ms)
+12-24 22:59:58.053 I/DOSV    ( 4284): app 1: ventana nueva 5-5
+12-24 22:59:58.165 I/DOSV    ( 4284): abrir app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 22:59:59.690 I/StradaVentana( 4284): marcas 7 y 9 (22 ms)
+12-24 22:59:59.691 I/DOSV    ( 4284): app 2: ventana nueva 8-8
+12-24 22:59:59.716 I/DOSV    ( 4284): listo en 3876 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:03.586 I/DOSV    ( 4284): toque 1 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:03.798 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:05.308 I/DOSV    ( 4284): toque 2 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:05.507 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:06.589 I/DOSV    ( 4284): toque 3 | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:06.729 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:17.190 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:17.190 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:00:17.543 I/DOSV    ( 4284): escondidas a los 361 ms
+12-24 23:00:18.089 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,30][781,278]
+12-24 23:00:18.117 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:18.259 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:18.259 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:18.260 I/DOSV    ( 4284): btn si 910 184
+12-24 23:00:18.318 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,334][781,590]
+12-24 23:00:18.483 I/DOSV    ( 4284): listo en 1303 ms | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=false arriba=true
+12-24 23:00:18.803 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:21.287 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:21.287 I/DOSV    ( 4284): estado | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=true arriba=true
+12-24 23:00:21.638 I/DOSV    ( 4284): escondidas a los 368 ms
+12-24 23:00:22.145 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:22.188 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:22.390 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:00:22.428 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:22.428 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:22.551 I/DOSV    ( 4284): listo en 1281 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:22.700 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:25.259 I/DOSV    ( 4284): ocultar app 1
+12-24 23:00:25.282 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:25.282 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:00:25.632 I/DOSV    ( 4284): escondidas a los 372 ms
+12-24 23:00:26.141 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [499,30][1258,590]
+12-24 23:00:26.169 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:26.305 I/DOSV    ( 4284): listo en 1045 ms | 1=no  2=a la vista [499,30][1258,590] ocupado=false arriba=true
+12-24 23:00:26.335 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:26.335 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:26.336 I/DOSV    ( 4284): btn si 100 184
+12-24 23:00:28.797 I/DOSV    ( 4284): mostrar app 1
+12-24 23:00:28.819 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:28.819 I/DOSV    ( 4284): estado | 1=no  2=a la vista [499,30][1258,590] ocupado=true arriba=true
+12-24 23:00:29.169 I/DOSV    ( 4284): escondidas a los 372 ms
+12-24 23:00:29.670 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:29.687 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:29.855 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:00:29.887 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:29.887 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:29.887 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:29.887 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:29.887 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:29.887 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:29.888 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:29.888 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:29.888 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:29.888 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:30.018 I/DOSV    ( 4284): listo en 1222 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:30.060 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:32.728 I/DOSV    ( 4284): ocultar app 2
+12-24 23:00:32.749 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:32.749 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:00:33.100 I/DOSV    ( 4284): escondidas a los 372 ms
+12-24 23:00:33.611 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,30][781,590]
+12-24 23:00:33.643 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:33.776 I/DOSV    ( 4284): listo en 1044 ms | 1=a la vista [22,30][781,590] 2=no  ocupado=false arriba=true
+12-24 23:00:33.804 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:33.804 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:33.805 I/DOSV    ( 4284): btn si 910 184
+12-24 23:00:36.644 I/DOSV    ( 4284): mostrar app 2
+12-24 23:00:36.650 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:36.650 I/DOSV    ( 4284): estado | 1=a la vista [22,30][781,590] 2=no  ocupado=true arriba=true
+12-24 23:00:37.002 I/DOSV    ( 4284): escondidas a los 357 ms
+12-24 23:00:37.511 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:37.529 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:37.690 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:00:37.715 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:37.715 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:37.852 I/DOSV    ( 4284): listo en 1207 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:38.179 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:40.507 I/DOSV    ( 4284): ocultar las dos
+12-24 23:00:40.519 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:40.519 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:00:40.870 I/DOSV    ( 4284): escondidas a los 363 ms
+12-24 23:00:41.380 I/DOSV    ( 4284): listo en 857 ms | 1=no  2=no  ocupado=false arriba=true
+12-24 23:00:41.574 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:41.574 I/DOSV    ( 4284): btn si 100 126
+12-24 23:00:43.922 I/DOSV    ( 4284): mostrar las dos
+12-24 23:00:43.924 I/DOSV    ( 4284): estado | 1=no  2=no  ocupado=true arriba=true
+12-24 23:00:44.422 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:44.448 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:44.626 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:00:44.664 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:44.664 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:44.829 I/DOSV    ( 4284): listo en 907 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:00:44.766 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:47.410 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:47.410 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:00:47.763 I/DOSV    ( 4284): escondidas a los 363 ms
+12-24 23:00:48.265 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,183][626,590]
+12-24 23:00:48.280 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:48.447 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:48.451 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [654,183][1258,590]
+12-24 23:00:48.479 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:48.479 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:48.632 I/DOSV    ( 4284): listo en 1213 ms | 1=a la vista [654,183][1258,590] 2=a la vista [22,183][626,590] ocupado=false arriba=true
+12-24 23:00:51.085 I/DOSV    ( 4284): elegir app 1
+12-24 23:00:51.091 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:00:51.091 I/DOSV    ( 4284): estado | 1=a la vista [654,183][1258,590] 2=a la vista [22,183][626,590] ocupado=true arriba=true
+12-24 23:00:51.443 I/DOSV    ( 4284): escondidas a los 358 ms
+12-24 23:00:51.936 I/DOSV    ( 4284): listo en 851 ms | 1=no  2=no  ocupado=false arriba=true
+12-24 23:00:52.407 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:52.407 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:56.768 I/DOSV    ( 4284): lista cerrada sin elegir
+12-24 23:00:57.270 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,183][626,590]
+12-24 23:00:57.295 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:00:57.434 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [654,183][1258,590]
+12-24 23:00:57.485 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:00:57.485 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:00:57.485 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:00:57.485 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:00:57.485 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:00:57.485 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:00:57.486 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:00:57.486 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:00:57.486 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:00:57.486 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:00:57.596 I/DOSV    ( 4284): listo en 827 ms | 1=a la vista [654,183][1258,590] 2=a la vista [22,183][626,590] ocupado=false arriba=true
+12-24 23:01:00.383 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:00.384 I/DOSV    ( 4284): estado | 1=a la vista [654,183][1258,590] 2=a la vista [22,183][626,590] ocupado=true arriba=true
+12-24 23:01:00.736 I/DOSV    ( 4284): escondidas a los 366 ms
+12-24 23:01:01.237 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:00:57.438 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:01.248 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:01.434 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:01.450 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:01.450 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:01.596 I/DOSV    ( 4284): listo en 1226 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:01.663 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:05.854 I/DOSV    ( 4284): onStop | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:10.246 I/DOSV    ( 4284): onStart
+12-24 23:01:11.169 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:01:11.189 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:11.416 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:11.424 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:11.424 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:11.424 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:11.424 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:11.424 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:11.432 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:11.432 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:11.432 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:11.432 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:11.432 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:11.577 I/DOSV    ( 4284): listo en 931 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:11.816 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:18.550 I/DOSV    ( 4284): tocaron la tapa de app 1: se abre otra vez
+12-24 23:01:18.590 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:18.940 I/DOSV    ( 4284): escondidas a los 391 ms
+12-24 23:01:19.490 I/DOSV    ( 4284): abrir app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:01:19.652 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:19.652 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:21.077 I/StradaVentana( 4284): marcas 11 y 13 (86 ms)
+12-24 23:01:21.078 I/DOSV    ( 4284): app 1: ventana nueva 12-12,5-5
+12-24 23:01:21.149 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:21.310 I/DOSV    ( 4284): listo en 2760 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:21.439 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:24.459 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:24.465 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:01:24.810 I/DOSV    ( 4284): escondidas a los 371 ms
+12-24 23:01:25.344 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,30][781,278]
+12-24 23:01:25.399 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:25.523 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,334][781,590]
+12-24 23:01:25.548 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:25.562 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:25.563 I/DOSV    ( 4284): btn si 910 184
+12-24 23:01:25.684 I/DOSV    ( 4284): listo en 1244 ms | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=false arriba=true
+12-24 23:01:26.023 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:28.552 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:28.552 I/DOSV    ( 4284): estado | 1=a la vista [22,30][781,278] 2=a la vista [22,334][781,590] ocupado=true arriba=true
+12-24 23:01:28.902 I/DOSV    ( 4284): escondidas a los 363 ms
+12-24 23:01:29.425 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:01:29.552 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:30.023 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:30.023 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:30.023 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:30.196 I/DOSV    ( 4284): listo en 1644 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:30.452 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:33.019 I/DOSV    ( 4284): pantalla 720×1280, StradaOS 720×1280
+12-24 23:01:33.053 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:33.406 I/DOSV    ( 4284): escondidas a los 373 ms
+12-24 23:01:33.765 I/DOSV    ( 4284): btn ver1 49 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn elegir1 126 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn dos 203 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn lado 280 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn orden 357 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn toque 435 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn mas 513 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn elegir2 591 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn ver2 669 1234
+12-24 23:01:33.765 I/DOSV    ( 4284): btn si 100 155
+12-24 23:01:33.964 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,348][698,714]
+12-24 23:01:33.976 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:34.109 I/DOSV    ( 4284): btn ver1 49 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn elegir1 126 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn dos 203 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn lado 280 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn orden 357 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn toque 435 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn mas 513 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn elegir2 591 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn ver2 669 1234
+12-24 23:01:34.109 I/DOSV    ( 4284): btn si 100 155
+12-24 23:01:34.161 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,769][698,1150]
+12-24 23:01:34.323 I/DOSV    ( 4284): listo en 1289 ms | 1=a la vista [22,348][698,714] 2=a la vista [22,769][698,1150] ocupado=false arriba=true
+12-24 23:01:34.565 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:44.952 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:44.952 I/DOSV    ( 4284): estado | 1=a la vista [22,348][698,714] 2=a la vista [22,769][698,1150] ocupado=true arriba=true
+12-24 23:01:45.303 I/DOSV    ( 4284): escondidas a los 366 ms
+12-24 23:01:45.810 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,348][698,714]
+12-24 23:01:45.840 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:45.983 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,769][698,1150]
+12-24 23:01:46.006 I/DOSV    ( 4284): btn ver1 49 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn elegir1 126 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn dos 203 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn lado 280 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn orden 357 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn toque 435 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn mas 513 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn elegir2 591 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn ver2 669 1234
+12-24 23:01:46.006 I/DOSV    ( 4284): btn si 100 155
+12-24 23:01:46.146 I/DOSV    ( 4284): listo en 1209 ms | 1=a la vista [22,348][698,714] 2=a la vista [22,769][698,1150] ocupado=false arriba=true
+12-24 23:01:46.306 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:48.851 I/DOSV    ( 4284): ocultar app 1
+12-24 23:01:48.857 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:48.858 I/DOSV    ( 4284): estado | 1=a la vista [22,348][698,714] 2=a la vista [22,769][698,1150] ocupado=true arriba=true
+12-24 23:01:49.207 I/DOSV    ( 4284): escondidas a los 356 ms
+12-24 23:01:49.734 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,684][698,1150]
+12-24 23:01:49.774 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:49.895 I/DOSV    ( 4284): listo en 1044 ms | 1=no  2=a la vista [22,684][698,1150] ocupado=false arriba=true
+12-24 23:01:49.911 I/DOSV    ( 4284): btn ver1 49 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn elegir1 126 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn dos 203 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn lado 280 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn orden 357 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn toque 435 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn mas 513 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn elegir2 591 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn ver2 669 1234
+12-24 23:01:49.911 I/DOSV    ( 4284): btn si 100 155
+12-24 23:01:52.379 I/DOSV    ( 4284): mostrar app 1
+12-24 23:01:52.394 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:52.394 I/DOSV    ( 4284): estado | 1=no  2=a la vista [22,684][698,1150] ocupado=true arriba=true
+12-24 23:01:52.749 I/DOSV    ( 4284): escondidas a los 367 ms
+12-24 23:01:53.270 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,348][698,714]
+12-24 23:01:53.314 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:53.484 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [22,769][698,1150]
+12-24 23:01:53.502 I/DOSV    ( 4284): btn ver1 49 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn elegir1 126 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn dos 203 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn lado 280 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn orden 357 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn toque 435 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn mas 513 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn elegir2 591 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn ver2 669 1234
+12-24 23:01:53.502 I/DOSV    ( 4284): btn si 100 155
+12-24 23:01:53.655 I/DOSV    ( 4284): listo en 1276 ms | 1=a la vista [22,348][698,714] 2=a la vista [22,769][698,1150] ocupado=false arriba=true
+12-24 23:01:53.968 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:56.417 I/DOSV    ( 4284): pantalla 1280×720, StradaOS 1280×720
+12-24 23:01:56.485 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:01:56.837 I/DOSV    ( 4284): escondidas a los 404 ms
+12-24 23:01:57.173 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:57.173 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:57.174 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:57.174 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:57.377 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:01:57.411 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:01:57.558 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:01:57.581 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:01:57.581 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:01:57.719 I/DOSV    ( 4284): listo en 1286 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:01:57.972 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:02:08.254 I/DOSV    ( 4284): esconder (StradaOS al frente)
+12-24 23:02:08.254 I/DOSV    ( 4284): estado | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=true arriba=true
+12-24 23:02:08.608 I/DOSV    ( 4284): escondidas a los 359 ms
+12-24 23:02:09.130 I/DOSV    ( 4284): devolver app 1 com.google.android.apps.maps en [22,183][626,590]
+12-24 23:02:09.167 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0
+12-24 23:02:09.308 I/DOSV    ( 4284): devolver app 2 com.google.android.deskclock en [654,183][1258,590]
+12-24 23:02:09.322 I/DOSV    ( 4284): btn ver1 80 674
+12-24 23:02:09.322 I/DOSV    ( 4284): btn elegir1 219 674
+12-24 23:02:09.322 I/DOSV    ( 4284): btn dos 358 674
+12-24 23:02:09.322 I/DOSV    ( 4284): btn lado 498 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn orden 638 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn toque 778 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn mas 918 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn elegir2 1058 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn ver2 1198 674
+12-24 23:02:09.323 I/DOSV    ( 4284): btn si 1193 89
+12-24 23:02:09.469 I/DOSV    ( 4284): listo en 1221 ms | 1=a la vista [22,183][626,590] 2=a la vista [654,183][1258,590] ocupado=false arriba=true
+12-24 23:02:09.609 E/ActivityManager( 1940): applyOptionsLocked: Unknown animationType=0

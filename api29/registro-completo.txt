@@ -1,0 +1,49 @@
+--------- beginning of main
+--------- beginning of system
+12-24 22:58:48.096 I/DOSV    ( 4374): Google Android SDK built for x86 · Android 10 (API 29) · 1280×720 a 200 dpi
+12-24 22:58:48.096 I/DOSV    ( 4374): ventanas libres del fabricante: false · enable_freeform_support: 1 · force_resizable_activities: 1 · flotan: false
+12-24 22:58:48.096 I/DOSV    ( 4374): sdk_gphone_x86-userdebug 10 QSR1.211112.011 13135432 dev-keys
+12-24 22:58:48.096 I/DOSV    ( 4374): Halo, prueba técnica r4
+12-24 22:58:48.097 I/DOSV    ( 4374): — guía, paso 0
+12-24 22:58:48.097 I/DOSV    ( 4374): onStart
+12-24 22:58:48.105 I/DOSV    ( 4374): al frente true
+12-24 22:58:48.652 I/DOSV    ( 4374): pantalla 1280×720, StradaOS 1280×720
+12-24 22:58:49.354 I/DOSV    ( 4374): btn ver1 80 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn elegir1 219 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn dos 358 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn lado 498 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn orden 638 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn toque 778 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn mas 918 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn elegir2 1058 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn ver2 1198 674
+12-24 22:58:49.354 I/DOSV    ( 4374): btn si 100 126
+--------- beginning of crash
+12-24 22:59:09.143 E/AndroidRuntime( 1893): *** FATAL EXCEPTION IN SYSTEM PROCESS: Thread-86
+12-24 22:59:09.143 E/AndroidRuntime( 1893): java.lang.OutOfMemoryError: Failed to allocate a 4194320 byte allocation with 3913248 free bytes and 3821KB until OOM, target footprint 16777216, growth limit 16777216
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at java.util.Arrays.copyOf(Arrays.java:3161)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at java.io.ByteArrayOutputStream.grow(ByteArrayOutputStream.java:118)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at java.io.ByteArrayOutputStream.ensureCapacity(ByteArrayOutputStream.java:93)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at java.io.ByteArrayOutputStream.write(ByteArrayOutputStream.java:153)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at libcore.io.Streams.readFullyNoClose(Streams.java:122)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at com.android.server.updates.ConfigUpdateInstallReceiver.getAltContent(ConfigUpdateInstallReceiver.java:137)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at com.android.server.updates.ConfigUpdateInstallReceiver.access$000(ConfigUpdateInstallReceiver.java:39)
+12-24 22:59:09.143 E/AndroidRuntime( 1893): 	at com.android.server.updates.ConfigUpdateInstallReceiver$1.run(ConfigUpdateInstallReceiver.java:65)
+12-24 22:59:09.325 E/AndroidRuntime( 2265): FATAL EXCEPTION: main
+12-24 22:59:09.325 E/AndroidRuntime( 2265): Process: com.android.phone, PID: 2265
+12-24 22:59:09.325 E/AndroidRuntime( 2265): DeadSystemException: The system died; earlier logs will point to the root cause
+12-24 22:59:09.819 E/AndroidRuntime( 2836): FATAL EXCEPTION: main
+12-24 22:59:09.819 E/AndroidRuntime( 2836): Process: com.google.android.gms, PID: 2836
+12-24 22:59:09.819 E/AndroidRuntime( 2836): DeadSystemException: The system died; earlier logs will point to the root cause
+12-24 22:59:09.878 E/AndroidRuntime( 3300): FATAL EXCEPTION: main
+12-24 22:59:09.878 E/AndroidRuntime( 3300): Process: com.google.android.apps.messaging, PID: 3300
+12-24 22:59:09.878 E/AndroidRuntime( 3300): DeadSystemException: The system died; earlier logs will point to the root cause
+12-24 22:59:10.166 E/AndroidRuntime( 5248): FATAL EXCEPTION: main
+12-24 22:59:10.166 E/AndroidRuntime( 5248): Process: com.google.android.videos, PID: 5248
+12-24 22:59:10.166 E/AndroidRuntime( 5248): DeadSystemException: The system died; earlier logs will point to the root cause
+12-24 22:59:10.199 E/AndroidRuntime( 3729): FATAL EXCEPTION: main
+12-24 22:59:10.199 E/AndroidRuntime( 3729): Process: com.google.android.partnersetup, PID: 3729
+12-24 22:59:10.199 E/AndroidRuntime( 3729): DeadSystemException: The system died; earlier logs will point to the root cause
+12-24 22:59:10.645 E/AndroidRuntime( 2425): FATAL EXCEPTION: main
+12-24 22:59:10.645 E/AndroidRuntime( 2425): Process: com.google.android.gms.persistent, PID: 2425
+12-24 22:59:10.645 E/AndroidRuntime( 2425): DeadSystemException: The system died; earlier logs will point to the root cause

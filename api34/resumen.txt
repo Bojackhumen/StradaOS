@@ -1,0 +1,15 @@
+apps: com.google.android.apps.maps y com.google.android.deskclock (de com.google.android.apps.maps com.google.android.deskclock com.google.android.calendar com.google.android.contacts com.android.settings)
+BIEN | a-1-dos (deben verse: 12) · app1 bien pedido[22 183 626 590 ] está[22 183 626 590 | isOnScreen=true isVisible=true ] · app2 bien pedido[654 183 1258 590 ] está[654 183 1258 590 | isOnScreen=true isVisible=true ] | listo en 3988 ms 
+FALLA | a-2-toques (deben verse: 12) · app1 mal pedido[22 183 626 590 ] está[| ] · app2 bien pedido[654 183 1258 590 ] está[654 183 1258 590 | isOnScreen=true isVisible=true ] | listo en 3988 ms 
+toques recibidos en a: 3 de 3
+FALLA | b3-orden (deben verse: 12) · app1 mal pedido[22 30 781 278 ] está[| ] · app2 bien pedido[22 334 781 590 ] está[22 334 781 609 | isOnScreen=true isVisible=true ] | listo en 1287 ms 
+FALLA | b4-orden (deben verse: 12) · app1 mal pedido[22 213 626 620 ] está[| ] · app2 bien pedido[654 213 1258 620 ] está[654 213 1258 620 | isOnScreen=true isVisible=true ] | listo en 1388 ms 
+FALLA | v1-vertical (deben verse: 12) · app1 mal pedido[22 378 698 744 ] está[| ] · app2 bien pedido[22 799 698 1180 ] está[22 799 698 1180 | isOnScreen=true isVisible=true ] | listo en 1222 ms 
+BIEN | v2-vertical-sin-1 (deben verse: 2) · app1 bien pedido[] está[| ] · app2 bien pedido[22 714 698 1180 ] está[22 714 698 1180 | isOnScreen=true isVisible=true ] | listo en 1044 ms 
+FALLA | v3-vertical-dos (deben verse: 12) · app1 mal pedido[22 378 698 744 ] está[| ] · app2 bien pedido[22 799 698 1180 ] está[22 799 698 1180 | isOnScreen=true isVisible=true ] | listo en 1324 ms 
+FALLA | v4-horizontal (deben verse: 12) · app1 mal pedido[22 213 626 620 ] está[| ] · app2 bien pedido[654 213 1258 620 ] está[654 213 1258 620 | isOnScreen=true isVisible=true ] | listo en 1218 ms 
+— las dos siempre encima (pantalla completa detrás)
+FALLA | f-1-dos (deben verse: 12) · app1 mal pedido[22 183 626 590 ] está[| ] · app2 bien pedido[654 183 1258 590 ] está[654 183 1258 590 | isOnScreen=true isVisible=true ] | listo en 1199 ms 
+FALLA | f-2-toques (deben verse: 12) · app1 mal pedido[22 183 626 590 ] está[| ] · app2 bien pedido[654 183 1258 590 ] está[654 183 1258 590 | isOnScreen=true isVisible=true ] | listo en 1199 ms 
+toques recibidos en f: 3 de 3
+BIEN: 2 · FALLA: 8
