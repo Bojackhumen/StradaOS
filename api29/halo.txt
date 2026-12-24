@@ -1,0 +1,96 @@
+12-24 23:41:03.673 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:41:53.021 I/StradaHalo( 5385): abrir com.google.android.calendar en [524,152][1006,492]
+12-24 23:41:54.531 I/StradaHalo( 5385): tarea 1 5-5
+12-24 23:41:54.551 I/StradaHalo( 5385): listo 1=no 2=[524,152][1006,492]
+12-24 23:42:03.602 I/StradaHalo( 5385): estado 0 map a la vista [18,152][500,492]
+12-24 23:42:03.604 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:42:07.374 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:08.268 I/StradaHalo( 5385): abrir com.google.android.deskclock en [18,152][500,492]
+12-24 23:42:09.774 I/StradaHalo( 5385): tarea 1 8-8
+12-24 23:42:09.818 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:42:09.978 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:42:17.366 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,152][500,492]
+12-24 23:42:17.368 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:42:20.865 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:21.772 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,24][610,232]
+12-24 23:42:21.952 I/StradaHalo( 5385): devolver com.google.android.calendar en [18,278][610,492]
+12-24 23:42:22.121 I/StradaHalo( 5385): listo 1=[18,24][610,232] 2=[18,278][610,492]
+12-24 23:42:27.877 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,24][610,232]
+12-24 23:42:27.878 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [18,278][610,492]
+12-24 23:42:31.369 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:32.264 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:42:32.431 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:42:32.594 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:42:38.455 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:39.337 I/StradaHalo( 5385): devolver com.google.android.deskclock en [524,152][1006,492]
+12-24 23:42:39.502 I/StradaHalo( 5385): devolver com.google.android.calendar en [18,152][500,492]
+12-24 23:42:39.663 I/StradaHalo( 5385): listo 1=[524,152][1006,492] 2=[18,152][500,492]
+12-24 23:42:46.461 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [524,152][1006,492]
+12-24 23:42:46.462 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [18,152][500,492]
+12-24 23:42:49.996 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:50.865 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:42:51.030 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:42:51.190 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:42:56.964 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:42:57.868 I/StradaHalo( 5385): devolver com.google.android.calendar en [414,24][1006,492]
+12-24 23:42:58.049 I/StradaHalo( 5385): listo 1=no 2=[414,24][1006,492]
+12-24 23:43:03.992 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [414,24][1006,492]
+12-24 23:43:03.993 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [414,24][1006,492]
+12-24 23:43:07.523 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:43:08.404 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:43:08.587 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:43:08.780 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:43:14.539 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:43:15.403 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:43:20.536 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [18,152][500,492]
+12-24 23:43:20.537 I/StradaHalo( 5385): estado 1 com.google.android.calendar escondida [524,152][1006,492]
+12-24 23:43:24.681 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:43:24.853 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:43:25.017 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:43:32.170 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,152][500,492]
+12-24 23:43:32.171 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:43:35.357 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:43:35.708 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:43:40.696 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,152][500,492]
+12-24 23:43:40.698 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:43:43.887 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:43:44.063 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:43:44.222 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:43:49.854 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,152][500,492]
+12-24 23:43:49.855 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:43:53.049 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:43:53.400 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:43:59.030 I/StradaHalo( 5385): estado 0 com.google.android.deskclock a la vista [18,152][500,492]
+12-24 23:43:59.030 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:43:59.167 I/StradaHalo( 5385): devolver com.google.android.deskclock en [18,152][500,492]
+12-24 23:43:59.338 I/StradaHalo( 5385): devolver com.google.android.calendar en [524,152][1006,492]
+12-24 23:43:59.499 I/StradaHalo( 5385): listo 1=[18,152][500,492] 2=[524,152][1006,492]
+12-24 23:44:01.799 I/StradaHalo( 5385): pantalla completa: com.google.android.deskclock
+12-24 23:44:02.704 I/StradaHalo( 5385): abrir com.google.android.calendar en [524,152][1006,492]
+12-24 23:44:04.208 I/StradaHalo( 5385): tarea 1 12-12,5-5
+12-24 23:44:04.216 I/StradaHalo( 5385): listo 1=no 2=[524,152][1006,492]
+12-24 23:44:10.643 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [18,152][500,492]
+12-24 23:44:10.645 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [524,152][1006,492]
+12-24 23:44:14.104 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:44:14.462 I/StradaHalo( 5385): devolver com.google.android.calendar en [414,24][1006,492]
+12-24 23:44:14.623 I/StradaHalo( 5385): listo 1=no 2=[414,24][1006,492]
+12-24 23:44:26.887 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [414,24][1006,492]
+12-24 23:44:26.887 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [414,24][1006,492]
+12-24 23:44:39.406 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [414,24][1006,492]
+12-24 23:44:39.407 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [414,24][1006,492]
+12-24 23:44:41.519 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:44:41.869 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:44:50.272 I/StradaHalo( 5385): devolver com.google.android.calendar en [414,24][1006,492]
+12-24 23:44:50.432 I/StradaHalo( 5385): listo 1=no 2=[414,24][1006,492]
+12-24 23:44:55.639 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:44:56.040 I/StradaHalo( 5385): devolver com.google.android.calendar en [18,546][582,916]
+12-24 23:44:56.201 I/StradaHalo( 5385): listo 1=no 2=[18,546][582,916]
+12-24 23:45:14.262 I/StradaHalo( 5385): estado 0 com.google.android.deskclock escondida [18,546][582,916]
+12-24 23:45:14.262 I/StradaHalo( 5385): estado 1 com.google.android.calendar a la vista [18,546][582,916]
+12-24 23:45:17.424 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:45:18.305 I/StradaHalo( 5385): listo 1=no 2=no
+12-24 23:45:28.532 I/StradaHalo( 5385): devolver com.google.android.calendar en [18,546][582,916]
+12-24 23:45:28.693 I/StradaHalo( 5385): listo 1=no 2=[18,546][582,916]
+12-24 23:45:39.567 I/StradaHalo( 5385): esconder, forma 2
+12-24 23:45:39.937 I/StradaHalo( 5385): devolver com.google.android.calendar en [414,24][1006,492]
+12-24 23:45:40.098 I/StradaHalo( 5385): listo 1=no 2=[414,24][1006,492]

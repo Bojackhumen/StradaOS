@@ -1,0 +1,133 @@
+12-24 23:41:33.351 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:42:26.696 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:42:27.061 I/StradaHalo( 3253): abrir com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:42:28.715 I/StradaHalo( 3253): tarea 1 9-9
+12-24 23:42:28.715 I/StradaHalo( 3253): listo 1=no 2=[1180,247][2284,866]
+12-24 23:42:37.427 I/StradaHalo( 3253): estado 0 map a la vista [32,176][1136,866]
+12-24 23:42:37.430 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1180,247][2284,866]
+12-24 23:42:38.945 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:42:39.061 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:42:41.505 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:42:42.515 I/StradaHalo( 3253): abrir com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:42:44.112 I/StradaHalo( 3253): tarea 1 12-12
+12-24 23:42:44.175 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:42:44.348 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:42:51.614 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [32,176][1136,866]
+12-24 23:42:51.614 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1180,247][2284,866]
+12-24 23:42:53.150 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:42:53.208 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:42:55.675 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:42:56.644 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:42:56.818 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:42:57.029 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:43:02.775 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [32,176][1136,866]
+12-24 23:43:02.775 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1180,247][2284,866]
+12-24 23:43:04.328 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:04.381 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:06.513 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:07.497 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:43:07.685 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:43:07.867 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:43:13.564 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:14.573 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [1180,247][2284,866]
+12-24 23:43:14.802 I/StradaHalo( 3253): devolver com.google.android.deskclock en [32,176][1136,866]
+12-24 23:43:14.962 I/StradaHalo( 3253): listo 1=[1180,247][2284,866] 2=[32,176][1136,866]
+12-24 23:43:20.681 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [1180,247][2284,866]
+12-24 23:43:20.681 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [32,176][1136,866]
+12-24 23:43:22.234 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:22.284 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:24.438 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:25.449 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:43:25.644 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:43:25.808 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:43:31.453 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:32.415 I/StradaHalo( 3253): devolver com.google.android.deskclock en [780,68][2284,866]
+12-24 23:43:32.576 I/StradaHalo( 3253): listo 1=no 2=[780,68][2284,866]
+12-24 23:43:38.588 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [780,68][2284,866]
+12-24 23:43:38.588 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [780,68][2284,866]
+12-24 23:43:40.137 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:40.190 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:42.425 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:43.302 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:43:43.526 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:43:43.737 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:43:49.472 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:43:50.366 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:43:55.587 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [32,274][1136,866]
+12-24 23:43:55.587 I/StradaHalo( 3253): estado 1 com.google.android.deskclock escondida [1180,274][2284,866]
+12-24 23:43:57.131 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:43:57.186 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:00.512 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [32,176][1136,866]
+12-24 23:44:00.746 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:44:00.943 I/StradaHalo( 3253): listo 1=[32,176][1136,866] 2=[1180,247][2284,866]
+12-24 23:44:08.038 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [32,176][1136,866]
+12-24 23:44:08.038 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1180,247][2284,866]
+12-24 23:44:09.597 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:09.653 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:11.220 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:44:11.635 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [30,233][1138,873]
+12-24 23:44:12.020 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:44:12.181 I/StradaHalo( 3253): listo 1=[30,233][1138,873] 2=[1180,247][2284,866]
+12-24 23:44:12.203 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:44:12.570 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [30,233][1138,873]
+12-24 23:44:12.943 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1180,247][2284,866]
+12-24 23:44:13.168 I/StradaHalo( 3253): listo 1=[30,233][1138,873] 2=[1180,247][2284,866]
+12-24 23:44:13.241 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:44:13.598 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [30,233][1138,873]
+12-24 23:44:13.768 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1178,305][2286,873]
+12-24 23:44:13.928 I/StradaHalo( 3253): listo 1=[30,233][1138,873] 2=[1178,305][2286,873]
+12-24 23:44:17.657 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [30,233][1138,873]
+12-24 23:44:17.661 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1178,305][2286,873]
+12-24 23:44:19.181 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:19.234 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:26.932 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [30,233][1138,873]
+12-24 23:44:26.932 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1178,305][2286,873]
+12-24 23:44:28.478 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:28.530 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:30.121 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:44:30.473 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:44:36.206 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps a la vista [30,233][1138,873]
+12-24 23:44:36.206 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [1178,305][2286,873]
+12-24 23:44:36.348 I/StradaHalo( 3253): devolver com.google.android.apps.maps en [30,233][1138,873]
+12-24 23:44:36.531 I/StradaHalo( 3253): devolver com.google.android.deskclock en [1178,305][2286,873]
+12-24 23:44:36.712 I/StradaHalo( 3253): listo 1=[30,233][1138,873] 2=[1178,305][2286,873]
+12-24 23:44:37.755 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:37.821 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:39.277 I/StradaHalo( 3253): pantalla completa: com.google.android.apps.maps
+12-24 23:44:40.049 I/StradaHalo( 3253): abrir com.google.android.deskclock en [780,68][2284,866]
+12-24 23:44:41.573 I/StradaHalo( 3253): tarea 0 9-9
+12-24 23:44:41.576 I/StradaHalo( 3253): listo 1=no 2=[780,68][2284,866]
+12-24 23:44:47.200 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [780,68][2284,866]
+12-24 23:44:47.200 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [780,68][2284,866]
+12-24 23:44:48.761 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:44:48.811 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:45:03.675 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [780,68][2284,866]
+12-24 23:45:03.675 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [780,68][2284,866]
+12-24 23:45:05.155 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:45:05.235 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:45:16.579 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [780,68][2284,866]
+12-24 23:45:16.579 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [780,68][2284,866]
+12-24 23:45:18.702 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:45:19.094 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:45:27.789 I/StradaHalo( 3253): devolver com.google.android.deskclock en [780,68][2284,866]
+12-24 23:45:27.969 I/StradaHalo( 3253): listo 1=no 2=[780,68][2284,866]
+12-24 23:45:33.141 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:45:33.500 I/StradaHalo( 3253): devolver com.google.android.deskclock en [32,1302][1048,2102]
+12-24 23:45:33.686 I/StradaHalo( 3253): listo 1=no 2=[32,1302][1048,2102]
+12-24 23:45:33.701 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:45:34.123 I/StradaHalo( 3253): devolver com.google.android.deskclock en [32,1304][1048,2136]
+12-24 23:45:34.360 I/StradaHalo( 3253): listo 1=no 2=[32,1304][1048,2136]
+12-24 23:45:34.400 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:45:34.764 I/StradaHalo( 3253): devolver com.google.android.deskclock en [32,1302][1048,2102]
+12-24 23:45:34.924 I/StradaHalo( 3253): listo 1=no 2=[32,1302][1048,2102]
+12-24 23:45:52.777 I/StradaHalo( 3253): estado 0 com.google.android.apps.maps escondida [32,1302][1048,2102]
+12-24 23:45:52.777 I/StradaHalo( 3253): estado 1 com.google.android.deskclock a la vista [32,1302][1048,2102]
+12-24 23:45:54.316 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:45:54.373 I/adbd    ( 2224): adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'StradaHalo:I''
+12-24 23:45:55.932 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:45:56.859 I/StradaHalo( 3253): listo 1=no 2=no
+12-24 23:46:08.310 I/StradaHalo( 3253): devolver com.google.android.deskclock en [32,1302][1048,2102]
+12-24 23:46:08.500 I/StradaHalo( 3253): listo 1=no 2=[32,1302][1048,2102]
+12-24 23:46:19.799 I/StradaHalo( 3253): esconder, forma -1
+12-24 23:46:20.162 I/StradaHalo( 3253): devolver com.google.android.deskclock en [737,98][2286,873]
+12-24 23:46:20.330 I/StradaHalo( 3253): listo 1=no 2=[737,98][2286,873]

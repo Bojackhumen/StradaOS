@@ -1,0 +1,114 @@
+12-24 23:41:36.023 I/StradaHalo( 3004): listo 1=no 2=no
+12-24 23:42:24.284 I/StradaHalo( 3004): abrir com.google.android.deskclock en [523,144][1007,466]
+12-24 23:42:25.849 I/StradaHalo( 3004): tarea 1 8-8
+12-24 23:42:25.849 I/StradaHalo( 3004): listo 1=no 2=[523,144][1007,466]
+12-24 23:42:34.844 I/StradaHalo( 3004): estado 0 map a la vista [17,144][501,466]
+12-24 23:42:34.844 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:42:38.465 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:42:38.963 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:42:41.276 I/StradaHalo( 3004): abrir com.google.android.apps.maps en [17,144][501,466]
+12-24 23:42:42.792 I/StradaHalo( 3004): tarea 1 11-11
+12-24 23:42:42.830 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:42:42.996 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:42:48.567 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,144][501,466]
+12-24 23:42:48.567 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:42:52.117 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:42:52.635 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:42:55.526 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,24][630,220]
+12-24 23:42:55.732 I/StradaHalo( 3004): devolver com.google.android.deskclock en [17,263][630,466]
+12-24 23:42:55.941 I/StradaHalo( 3004): listo 1=[17,24][630,220] 2=[17,263][630,466]
+12-24 23:42:59.446 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,24][630,220]
+12-24 23:42:59.448 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [17,263][630,466]
+12-24 23:43:02.930 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:03.955 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:43:04.173 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:43:04.333 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:43:09.977 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:10.440 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:43:13.258 I/StradaHalo( 3004): esconder, forma 0
+12-24 23:43:14.384 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [523,144][1007,466]
+12-24 23:43:14.574 I/StradaHalo( 3004): devolver com.google.android.deskclock en [17,144][501,466]
+12-24 23:43:14.783 I/StradaHalo( 3004): listo 1=[523,144][1007,466] 2=[17,144][501,466]
+12-24 23:43:17.469 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [523,144][1007,466]
+12-24 23:43:17.470 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [17,144][501,466]
+12-24 23:43:20.953 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:21.662 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:43:24.406 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:43:24.615 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:43:24.801 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:43:27.978 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:28.531 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:43:31.381 I/StradaHalo( 3004): devolver com.google.android.deskclock en [394,24][1007,466]
+12-24 23:43:31.603 I/StradaHalo( 3004): listo 1=no 2=[394,24][1007,466]
+12-24 23:43:35.116 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [394,24][1007,466]
+12-24 23:43:35.116 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [394,24][1007,466]
+12-24 23:43:38.576 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:39.000 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:43:40.150 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:43:40.341 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:43:40.645 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:43:45.613 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:43:46.226 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:43:49.561 I/StradaHalo( 3004): listo 1=no 2=no
+12-24 23:43:51.777 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [17,144][501,466]
+12-24 23:43:51.777 I/StradaHalo( 3004): estado 1 com.google.android.deskclock escondida [523,144][1007,466]
+12-24 23:43:55.852 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:43:56.148 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:43:56.317 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:44:03.458 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,144][501,466]
+12-24 23:44:03.458 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:44:06.637 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:44:07.227 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:44:09.645 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:44:09.833 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:44:10.053 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:44:12.696 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,144][501,466]
+12-24 23:44:12.696 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:44:22.086 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,144][501,466]
+12-24 23:44:22.086 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:44:25.319 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:44:25.975 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:44:27.080 I/StradaHalo( 3004): listo 1=no 2=no
+12-24 23:44:31.373 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps a la vista [17,144][501,466]
+12-24 23:44:31.373 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [523,144][1007,466]
+12-24 23:44:32.147 I/StradaHalo( 3004): devolver com.google.android.apps.maps en [17,144][501,466]
+12-24 23:44:32.350 I/StradaHalo( 3004): devolver com.google.android.deskclock en [523,144][1007,466]
+12-24 23:44:32.511 I/StradaHalo( 3004): listo 1=[17,144][501,466] 2=[523,144][1007,466]
+12-24 23:44:35.462 I/StradaHalo( 3004): pantalla completa: com.google.android.apps.maps
+12-24 23:44:36.471 I/StradaHalo( 3004): abrir com.google.android.deskclock en [394,24][1007,466]
+12-24 23:44:37.987 I/StradaHalo( 3004): tarea 0 8-8
+12-24 23:44:37.989 I/StradaHalo( 3004): listo 1=no 2=[394,24][1007,466]
+12-24 23:44:43.076 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [394,24][1007,466]
+12-24 23:44:43.076 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [394,24][1007,466]
+12-24 23:44:59.451 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [394,24][1007,466]
+12-24 23:44:59.452 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [394,24][1007,466]
+12-24 23:45:11.926 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [394,24][1007,466]
+12-24 23:45:11.926 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [394,24][1007,466]
+12-24 23:45:14.129 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:45:15.104 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:45:15.704 I/StradaHalo( 3004): listo 1=no 2=no
+12-24 23:45:22.814 I/StradaHalo( 3004): devolver com.google.android.deskclock en [394,24][1007,466]
+12-24 23:45:23.056 I/StradaHalo( 3004): listo 1=no 2=[394,24][1007,466]
+12-24 23:45:28.211 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:45:28.735 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:45:29.448 I/StradaHalo( 3004): esconder, forma 0
+12-24 23:45:30.093 I/StradaHalo( 3004): esconder, forma 2
+12-24 23:45:30.712 I/StradaHalo( 3004): esconder, forma 0
+12-24 23:45:31.335 I/StradaHalo( 3004): devolver com.google.android.deskclock en [18,529][582,884]
+12-24 23:45:31.502 I/StradaHalo( 3004): listo 1=no 2=[18,529][582,884]
+12-24 23:45:46.849 I/StradaHalo( 3004): estado 0 com.google.android.apps.maps escondida [18,529][582,884]
+12-24 23:45:46.850 I/StradaHalo( 3004): estado 1 com.google.android.deskclock a la vista [18,529][582,884]
+12-24 23:45:50.024 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:45:50.479 I/StradaHalo( 3004): esconder, forma 1
+12-24 23:45:51.196 I/StradaHalo( 3004): esconder, forma 0
+12-24 23:45:51.825 I/StradaHalo( 3004): esconder, forma 2
+12-24 23:45:52.450 I/StradaHalo( 3004): esconder, forma 0
+12-24 23:45:53.571 I/StradaHalo( 3004): listo 1=no 2=no
+12-24 23:46:01.160 I/StradaHalo( 3004): devolver com.google.android.deskclock en [18,529][582,884]
+12-24 23:46:01.392 I/StradaHalo( 3004): listo 1=no 2=[18,529][582,884]
+12-24 23:46:12.326 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:46:12.687 I/StradaHalo( 3004): devolver com.google.android.deskclock en [379,40][1008,470]
+12-24 23:46:12.895 I/StradaHalo( 3004): listo 1=no 2=[379,40][1008,470]
+12-24 23:46:12.908 I/StradaHalo( 3004): esconder, forma -1
+12-24 23:46:13.367 I/StradaHalo( 3004): devolver com.google.android.deskclock en [379,40][1008,470]
+12-24 23:46:13.608 I/StradaHalo( 3004): listo 1=no 2=[379,40][1008,470]
