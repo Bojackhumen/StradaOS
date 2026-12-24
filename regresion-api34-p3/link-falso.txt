@@ -1,0 +1,99 @@
+link-falso: pantalla StradaOS 1024 x 540 capacidades 3
+link-falso: conectado
+link-falso: control táctil 1
+link-falso: giro 1
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: la pantalla pide 24 cuadros por segundo
+link-falso: toque abajo 0.500 0.400 (352x768) t=1798087092508
+link-falso: toque arriba 0.500 0.400 (352x768) t=1798087092590
+link-falso: toque abajo 0.500 0.750 (352x768) t=1798087096018
+link-falso: toque mover 0.500 0.687 (352x768) t=1798087096050
+link-falso: toque mover 0.500 0.625 (352x768) t=1798087096078
+link-falso: toque mover 0.500 0.562 (352x768) t=1798087096119
+link-falso: toque mover 0.500 0.500 (352x768) t=1798087096138
+link-falso: toque mover 0.500 0.438 (352x768) t=1798087096179
+link-falso: toque mover 0.500 0.375 (352x768) t=1798087096205
+link-falso: toque mover 0.500 0.313 (352x768) t=1798087096247
+link-falso: toque mover 0.500 0.250 (352x768) t=1798087096267
+link-falso: toque arriba 0.500 0.250 (352x768) t=1798087096289
+link-falso: tecla atrás
+link-falso: tecla inicio
+link-falso: tecla recientes
+link-falso: girar horizontal
+link-falso: giro 3
+link-falso: girar normal
+link-falso: giro 1
+link-falso: giro 0
+link-falso: giro 1
+link-falso: la pantalla pide 30 cuadros por segundo
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: toque abajo 0.800 0.200 (352x768) t=1798087131481
+link-falso: toque arriba 0.800 0.200 (352x768) t=1798087131560
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: control táctil 0
+link-falso: control táctil 2
+link-falso: control táctil 1
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: toque abajo 0.250 0.500 (768x352) t=1798087167487
+link-falso: toque arriba 0.250 0.500 (768x352) t=1798087167568
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: toque abajo 0.500 0.500 (352x768) t=1798087314756
+link-falso: toque arriba 0.500 0.500 (352x768) t=1798087314836
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: panel escondido
+link-falso: panel a la vista
+link-falso: fin

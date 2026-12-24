@@ -1,0 +1,575 @@
+ar	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ar	2.56.0-prueba
+ar	Android 14 (API 34)
+ar	Android Auto
+ar	Bluetooth
+ar	Calles que cruzan: —
+ar	Cancion de prueba
+ar	Canción de prueba — StradaOS
+ar	CarPlay
+ar	Carátula de internet: apagada
+ar	Cuadros por segundo en movimiento (2D): 26
+ar	Esri رمادي داكن
+ar	Memoria del mapa: 12 de 96 MB · repetidas: 0
+ar	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+ar	OpenStreetMap
+ar	OpenTopoMap
+ar	Pantalla FYT (com.syu.bt): no aplica
+ar	SecurityException
+ar	StradaOS
+ar	Vista: 2D · teselas en el último cuadro: 24
+ar	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ar	com.stradaos.launcher.debug
+ar	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ar	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ar	mph
+ar	— / Bluetooth
+ar	• Esri رمادي داكن: لم يُجرَّب
+ar	• OpenStreetMap: لم يُجرَّب
+ar	• OpenTopoMap: لم يُجرَّب
+de	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+de	2.56.0-prueba
+de	Anbieter: OSM Deutschland
+de	Android 14 (API 34)
+de	Android Auto
+de	Bluetooth
+de	Calles que cruzan: —
+de	Cancion de prueba
+de	Canción de prueba — StradaOS
+de	CarPlay
+de	Carátula de internet: apagada
+de	Cuadros por segundo en movimiento (2D): 29
+de	Deutsch
+de	Esri dunkelgrau
+de	Fehler in Folge: 0
+de	GPS des Geräts: an · Netzwerkortung: aus
+de	Getestete Quellen:
+de	Heruntergeladene Kacheln: 24 · im Cache: 24
+de	Keine
+de	Letzter Fehler: —
+de	Letztes Signal: vor 0 s
+de	Live-Verkehr: inaktiv
+de	Memoria del mapa: 12 de 96 MB · repetidas: 0
+de	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+de	OSM Deutschland
+de	OSM Frankreich
+de	OSM Humanitär
+de	Offline-Karte: keine
+de	OpenStreetMap
+de	OpenTopoMap
+de	Pantalla FYT (com.syu.bt): no aplica
+de	Position: 4.65330, -74.08360
+de	Satelliten: 6 sichtbar · 0 genutzt
+de	SecurityException
+de	Standortberechtigung: ja
+de	StradaOS
+de	Suche seit 20 min
+de	TLS bereit (TLSv1.2), 118 Wurzeln
+de	Tatsächlich
+de	Vista: 2D · teselas en el último cuadro: 24
+de	Wie Musik
+de	Zoom: 17
+de	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+de	com.stradaos.launcher.debug
+de	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+de	github.com/lordnordic-debug/StradaOS\nstradaos.org
+de	mph
+de	nicht getestet
+de	— / Bluetooth
+de	• Esri dunkelgrau: nicht getestet
+de	• OSM Deutschland: OK
+de	• OSM Frankreich: nicht getestet
+de	• OSM Humanitär: nicht getestet
+de	• OpenStreetMap: nicht getestet
+de	• OpenTopoMap: nicht getestet
+en	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+en	2.56.0-prueba
+en	Android 14 (API 34)
+en	Android Auto
+en	Bluetooth
+en	Calles que cruzan: —
+en	Cancion de prueba
+en	Canción de prueba — StradaOS
+en	CarPlay
+en	Carátula de internet: apagada
+en	Cuadros por segundo en movimiento (2D): 32
+en	English
+en	Errors in a row: 0
+en	Esri dark gray
+en	Head unit GPS: on · network location: off
+en	Last error: —
+en	Last signal: 0 s ago
+en	Like music
+en	Live traffic: inactive
+en	Location permission: yes
+en	Memoria del mapa: 12 de 96 MB · repetidas: 0
+en	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+en	None
+en	OSM France
+en	OSM Germany
+en	OSM Humanitarian
+en	Offline map: none
+en	OpenStreetMap
+en	OpenTopoMap
+en	Pantalla FYT (com.syu.bt): no aplica
+en	Position: 4.65330, -74.08360
+en	Provider: OSM Germany
+en	Satellites: 6 in view · 0 in use
+en	Searching for 19 min
+en	SecurityException
+en	Sources tried:
+en	StradaOS
+en	TLS ready (TLSv1.2), 118 roots
+en	Tiles downloaded: 24 · cached: 24
+en	Vista: 2D · teselas en el último cuadro: 24
+en	Zoom: 17
+en	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+en	com.stradaos.launcher.debug
+en	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+en	github.com/lordnordic-debug/StradaOS\nstradaos.org
+en	mph
+en	not tried
+en	— / Bluetooth
+en	• Esri dark gray: not tried
+en	• OSM France: not tried
+en	• OSM Germany: OK
+en	• OSM Humanitarian: not tried
+en	• OpenStreetMap: not tried
+en	• OpenTopoMap: not tried
+fr	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+fr	2.56.0-prueba
+fr	Android 14 (API 34)
+fr	Android Auto
+fr	Aucune
+fr	Autorisation de position : oui
+fr	Bluetooth
+fr	Calles que cruzan: —
+fr	Cancion de prueba
+fr	Canción de prueba — StradaOS
+fr	CarPlay
+fr	Carte hors ligne : aucune
+fr	Carátula de internet: apagada
+fr	Comme la musique
+fr	Cuadros por segundo en movimiento (2D): 27
+fr	Dernier signal : il y a 0 s
+fr	Dernière erreur : —
+fr	Erreurs consécutives : 0
+fr	Esri gris foncé
+fr	Esri gris foncé 
+fr	Fournisseur : OSM Allemagne
+fr	Français
+fr	GPS de l'appareil : activé · position par le réseau : désactivée
+fr	Memoria del mapa: 12 de 96 MB · repetidas: 0
+fr	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+fr	OSM Allemagne
+fr	OSM Allemagne 
+fr	OSM France
+fr	OSM France 
+fr	OSM Humanitaire
+fr	OSM Humanitaire 
+fr	OpenStreetMap
+fr	OpenStreetMap 
+fr	OpenTopoMap
+fr	OpenTopoMap 
+fr	Pantalla FYT (com.syu.bt): no aplica
+fr	Position : 4.65330, -74.08360
+fr	Recherche depuis 23 min
+fr	Réel
+fr	Satellites : 6 visibles · 0 utilisés
+fr	SecurityException
+fr	Sources testées :
+fr	StradaOS
+fr	TLS prêt (TLSv1.2), 118 racines
+fr	Trafic en direct : inactif
+fr	Tuiles téléchargées : 24 · en cache : 24
+fr	Vista: 2D · teselas en el último cuadro: 24
+fr	Zoom : 17
+fr	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+fr	com.stradaos.launcher.debug
+fr	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+fr	github.com/lordnordic-debug/StradaOS\nstradaos.org
+fr	mph
+fr	non testée
+fr	— / Bluetooth
+hu	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+hu	2.56.0-prueba
+hu	24 perce keres
+hu	Android 14 (API 34)
+hu	Android Auto
+hu	Bluetooth
+hu	Calles que cruzan: —
+hu	Cancion de prueba
+hu	Canción de prueba — StradaOS
+hu	CarPlay
+hu	Carátula de internet: apagada
+hu	Cuadros por segundo en movimiento (2D): 28
+hu	Egymás utáni hibák: 0
+hu	Esri sötétszürke
+hu	Fejegység GPS: be · hálózati hely: ki
+hu	Helymeghatározási engedély: igen
+hu	Kipróbált források:
+hu	Letöltött csempék: 24 · gyorsítótárban: 24
+hu	Magyar
+hu	Memoria del mapa: 12 de 96 MB · repetidas: 0
+hu	Mint a zene
+hu	Műholdak: 6 látható · 0 használatban
+hu	Nagyítás: 17
+hu	Nincs
+hu	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+hu	OSM Franciaország
+hu	OSM Humanitárius
+hu	OSM Németország
+hu	Offline térkép: nincs
+hu	OpenStreetMap
+hu	OpenTopoMap
+hu	Pantalla FYT (com.syu.bt): no aplica
+hu	Pozíció: 4.65330, -74.08360
+hu	SecurityException
+hu	StradaOS
+hu	Szolgáltató: OSM Németország
+hu	TLS kész (TLSv1.2), 118 gyökér
+hu	Utolsó hiba: —
+hu	Utolsó jel: 0 mp-e
+hu	Valós
+hu	Vista: 2D · teselas en el último cuadro: 24
+hu	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+hu	com.stradaos.launcher.debug
+hu	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+hu	github.com/lordnordic-debug/StradaOS\nstradaos.org
+hu	mph
+hu	nem kipróbált
+hu	Élő forgalom: inaktív
+hu	— / Bluetooth
+hu	• Esri sötétszürke: nem kipróbált
+hu	• OSM Franciaország: nem kipróbált
+hu	• OSM Humanitárius: nem kipróbált
+hu	• OSM Németország: OK
+hu	• OpenStreetMap: nem kipróbált
+hu	• OpenTopoMap: nem kipróbált
+it	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+it	2.56.0-prueba
+it	Android 14 (API 34)
+it	Android Auto
+it	Bluetooth
+it	Calles que cruzan: —
+it	Cancion de prueba
+it	Canción de prueba — StradaOS
+it	CarPlay
+it	Carátula de internet: apagada
+it	Come la musica
+it	Cuadros por segundo en movimiento (2D): 30
+it	Errori consecutivi: 0
+it	Esri grigio scuro
+it	Fonti provate:
+it	Fornitore: OSM Germania
+it	GPS del dispositivo: acceso · posizione da rete: spenta
+it	In ricerca da 20 min
+it	Italiano
+it	Mappa offline: nessuno
+it	Memoria del mapa: 12 de 96 MB · repetidas: 0
+it	Nessuna
+it	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+it	OSM Germania
+it	OSM Umanitario
+it	OpenStreetMap
+it	OpenTopoMap
+it	Pantalla FYT (com.syu.bt): no aplica
+it	Permesso di posizione: sì
+it	Posizione: 4.65330, -74.08360
+it	Reale
+it	Satelliti: 6 visibili · 0 in uso
+it	SecurityException
+it	StradaOS
+it	TLS pronto (TLSv1.2), 118 radici
+it	Tessere scaricate: 24 · in cache: 24
+it	Traffico in tempo reale: inattivo
+it	Ultimo errore: —
+it	Ultimo segnale: 1 s fa
+it	Vista: 2D · teselas en el último cuadro: 24
+it	Zoom: 17
+it	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+it	com.stradaos.launcher.debug
+it	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+it	github.com/lordnordic-debug/StradaOS\nstradaos.org
+it	mph
+it	non provata
+it	— / Bluetooth
+it	• Esri grigio scuro: non provata
+it	• OSM Francia: non provata
+it	• OSM Germania: OK
+it	• OSM Umanitario: non provata
+it	• OpenStreetMap: non provata
+it	• OpenTopoMap: non provata
+ms	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ms	2.56.0-prueba
+ms	Android 14 (API 34)
+ms	Android Auto
+ms	Bluetooth
+ms	Calles que cruzan: —
+ms	Cancion de prueba
+ms	Canción de prueba — StradaOS
+ms	CarPlay
+ms	Carátula de internet: apagada
+ms	Cuadros por segundo en movimiento (2D): 20
+ms	Esri kelabu gelap
+ms	GPS unit: hidup · lokasi rangkaian: mati
+ms	Isyarat terakhir: 1 s lalu
+ms	Jubin dimuat turun: 24 · dalam cache: 24
+ms	Kebenaran lokasi: ya
+ms	Kedudukan: 4.65330, -74.08360
+ms	Melayu
+ms	Memoria del mapa: 12 de 96 MB · repetidas: 0
+ms	Mencari sejak 21 min
+ms	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+ms	OSM Jerman
+ms	OSM Kemanusiaan
+ms	OSM Perancis
+ms	OpenStreetMap
+ms	OpenTopoMap
+ms	Pantalla FYT (com.syu.bt): no aplica
+ms	Pembekal: OSM Jerman
+ms	Peta luar talian: tiada
+ms	Ralat berturut-turut: 0
+ms	Ralat terakhir: —
+ms	Satelit: 6 kelihatan · 0 digunakan
+ms	Sebenar
+ms	SecurityException
+ms	Seperti muzik
+ms	StradaOS
+ms	Sumber dicuba:
+ms	TLS sedia (TLSv1.2), 118 akar
+ms	Tiada
+ms	Trafik langsung: tidak aktif
+ms	Vista: 2D · teselas en el último cuadro: 24
+ms	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ms	belum dicuba
+ms	com.stradaos.launcher.debug
+ms	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ms	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ms	mph
+ms	— / Bluetooth
+ms	• Esri kelabu gelap: belum dicuba
+ms	• OSM Jerman: OK
+ms	• OSM Kemanusiaan: belum dicuba
+ms	• OSM Perancis: belum dicuba
+ms	• OpenStreetMap: belum dicuba
+ms	• OpenTopoMap: belum dicuba
+pl	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+pl	2.56.0-prueba
+pl	Android 14 (API 34)
+pl	Android Auto
+pl	Bluetooth
+pl	Brak
+pl	Calles que cruzan: —
+pl	Cancion de prueba
+pl	Canción de prueba — StradaOS
+pl	CarPlay
+pl	Carátula de internet: apagada
+pl	Cuadros por segundo en movimiento (2D): 29
+pl	Dostawca: OSM Niemcy
+pl	Esri ciemnoszary
+pl	GPS jednostki głównej: włączone · lokalizacja na podstawie sieci: wyłączone
+pl	Jak muzyka
+pl	Kolejne błędy: 0
+pl	Mapa offline: brak
+pl	Memoria del mapa: 12 de 96 MB · repetidas: 0
+pl	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+pl	OSM Francja
+pl	OSM Humanitarian
+pl	OSM Niemcy
+pl	OpenStreetMap
+pl	OpenTopoMap
+pl	Ostatni błąd: —
+pl	Ostatni sygnał: 1 s temu
+pl	Pantalla FYT (com.syu.bt): no aplica
+pl	Pobrane kafelki: 24 · w pamięci podręcznej: 24
+pl	Polski
+pl	Powiększenie: 17
+pl	Pozycja: 4.65330, -74.08360
+pl	Ruch na żywo: nieaktywny
+pl	Rzeczywisty
+pl	Satelity: 6 widocznych · 0 w użyciu
+pl	SecurityException
+pl	Sprawdzone źródła:
+pl	StradaOS
+pl	TLS gotowe (TLSv1.2), 118 certyfikatów głównych
+pl	Uprawnienie do lokalizacji: tak
+pl	Vista: 2D · teselas en el último cuadro: 24
+pl	Wyszukiwanie trwa 24 min
+pl	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+pl	com.stradaos.launcher.debug
+pl	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+pl	github.com/lordnordic-debug/StradaOS\nstradaos.org
+pl	mph
+pl	nie sprawdzono
+pl	— / Bluetooth
+pl	• Esri ciemnoszary: nie sprawdzono
+pl	• OSM Francja: nie sprawdzono
+pl	• OSM Humanitarian: nie sprawdzono
+pl	• OSM Niemcy: OK
+pl	• OpenStreetMap: nie sprawdzono
+pl	• OpenTopoMap: nie sprawdzono
+pt	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+pt	2.56.0-prueba
+pt	Android 14 (API 34)
+pt	Android Auto
+pt	Blocos baixados: 24 · em cache: 24
+pt	Bluetooth
+pt	Calles que cruzan: —
+pt	Cancion de prueba
+pt	Canción de prueba — StradaOS
+pt	CarPlay
+pt	Carátula de internet: apagada
+pt	Como a música
+pt	Cuadros por segundo en movimiento (2D): 27
+pt	Erros seguidos: 0
+pt	Esri cinza escuro
+pt	Fontes testadas:
+pt	GPS do aparelho: ligado · localização por rede: desligada
+pt	Mapa offline: nenhum
+pt	Memoria del mapa: 12 de 96 MB · repetidas: 0
+pt	Nenhum
+pt	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+pt	OSM Alemanha
+pt	OSM França
+pt	OSM Humanitário
+pt	OpenStreetMap
+pt	OpenTopoMap
+pt	Pantalla FYT (com.syu.bt): no aplica
+pt	Permissão de localização: sim
+pt	Português
+pt	Posição: 4.65330, -74.08360
+pt	Procurando há 19 min
+pt	Provedor: OSM Alemanha
+pt	Satélites: 6 visíveis · 0 em uso
+pt	SecurityException
+pt	StradaOS
+pt	TLS pronto (TLSv1.2), 118 raízes
+pt	Trânsito ao vivo: inativo
+pt	Vista: 2D · teselas en el último cuadro: 24
+pt	Zoom: 17
+pt	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+pt	com.stradaos.launcher.debug
+pt	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+pt	github.com/lordnordic-debug/StradaOS\nstradaos.org
+pt	mph
+pt	não testada
+pt	Último erro: —
+pt	Último sinal: há 0 s
+pt	— / Bluetooth
+pt	• Esri cinza escuro: não testada
+pt	• OSM Alemanha: OK
+pt	• OSM França: não testada
+pt	• OSM Humanitário: não testada
+pt	• OpenStreetMap: não testada
+pt	• OpenTopoMap: não testada
+ru	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ru	2.56.0-prueba
+ru	Android 14 (API 34)
+ru	Android Auto
+ru	Bluetooth
+ru	Calles que cruzan: —
+ru	Cancion de prueba
+ru	Canción de prueba — StradaOS
+ru	CarPlay
+ru	Carátula de internet: apagada
+ru	Cuadros por segundo en movimiento (2D): 30
+ru	Esri тёмно-серая
+ru	Memoria del mapa: 12 de 96 MB · repetidas: 0
+ru	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+ru	OpenStreetMap
+ru	OpenTopoMap
+ru	Pantalla FYT (com.syu.bt): no aplica
+ru	SecurityException
+ru	StradaOS
+ru	Vista: 2D · teselas en el último cuadro: 24
+ru	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+ru	com.stradaos.launcher.debug
+ru	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+ru	github.com/lordnordic-debug/StradaOS\nstradaos.org
+ru	mph
+ru	— / Bluetooth
+ru	• Esri тёмно-серая: не проверялось
+ru	• OpenStreetMap: не проверялось
+ru	• OpenTopoMap: не проверялось
+tr	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+tr	2.56.0-prueba
+tr	22 dk'dır arıyor
+tr	Android 14 (API 34)
+tr	Android Auto
+tr	Bluetooth
+tr	Calles que cruzan: —
+tr	Cancion de prueba
+tr	Canción de prueba — StradaOS
+tr	Canlı trafik: etkin değil
+tr	CarPlay
+tr	Carátula de internet: apagada
+tr	Cihaz GPS'i: açık · ağ konumu: kapalı
+tr	Cuadros por segundo en movimiento (2D): 30
+tr	Denenen kaynaklar:
+tr	Esri koyu gri
+tr	Hiçbiri
+tr	Konum izni: evet
+tr	Konum: 4.65330, -74.08360
+tr	Memoria del mapa: 12 de 96 MB · repetidas: 0
+tr	Müzik gibi
+tr	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+tr	OSM Almanya
+tr	OSM Fransa
+tr	OSM İnsani
+tr	OpenStreetMap
+tr	OpenTopoMap
+tr	Pantalla FYT (com.syu.bt): no aplica
+tr	Sağlayıcı: OSM Almanya
+tr	SecurityException
+tr	Son hata: —
+tr	Son sinyal: 0 sn önce
+tr	StradaOS
+tr	TLS hazır (TLSv1.2), 118 kök
+tr	Uydular: 6 görünür · 0 kullanımda
+tr	Vista: 2D · teselas en el último cuadro: 24
+tr	Yakınlaştırma: 17
+tr	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+tr	com.stradaos.launcher.debug
+tr	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+tr	denenmedi
+tr	github.com/lordnordic-debug/StradaOS\nstradaos.org
+tr	mph
+tr	Çevrimdışı harita: hiçbiri
+tr	Üst üste hatalar: 0
+tr	İndirilen döşemeler: 24 · önbellekte: 24
+tr	— / Bluetooth
+tr	• Esri koyu gri: denenmedi
+tr	• OSM Almanya: OK
+tr	• OSM Fransa: denenmedi
+tr	• OSM İnsani: denenmedi
+tr	• OpenStreetMap: denenmedi
+tr	• OpenTopoMap: denenmedi
+zh	  com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+zh	2.56.0-prueba
+zh	Android 14 (API 34)
+zh	Android Auto
+zh	Bluetooth
+zh	Calles que cruzan: —
+zh	Cancion de prueba
+zh	Canción de prueba — StradaOS
+zh	CarPlay
+zh	Carátula de internet: apagada
+zh	Cuadros por segundo en movimiento (2D): 30
+zh	Memoria del mapa: 12 de 96 MB · repetidas: 0
+zh	Nombre de la calle: Photon · 1990 ms · sin vía con nombre a menos de 30 m · consultas: 1 · se ve: nada
+zh	OpenStreetMap
+zh	OpenTopoMap
+zh	Pantalla FYT (com.syu.bt): no aplica
+zh	SecurityException
+zh	StradaOS
+zh	Vista: 2D · teselas en el último cuadro: 24
+zh	[Cancion de prueba, StradaOS, 00:30 / 03:20]
+zh	com.stradaos.launcher.debug
+zh	com.zjinnova.zlink: 04:38:09 · status=CONNECTED
+zh	github.com/lordnordic-debug/StradaOS\nstradaos.org
+zh	mph
+zh	— / Bluetooth
+zh	• Esri 深灰：未尝试
+zh	• OpenStreetMap：未尝试
+zh	• OpenTopoMap：未尝试

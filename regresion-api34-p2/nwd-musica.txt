@@ -1,0 +1,44 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+música NWD falsa: /tmp/nwdm-otra.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 76 ms
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+música NWD falsa: /tmp/nwdm.apk
+.github/scripts/nwd-musica-falsa/prueba.mp3: 1 file pushed, 0 skipped. 115.2 MB/s (7210 bytes in 0.000s)
+BIEN | (0) pantalla sin la app, igual que en la 2.56.0: «Cancion_OTRA»: si (debe ser: si) | tarjeta: «Cancion_OTRA» — «Artista_OTRA» · bc / Música · suena · carátula no
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 185 ms
+DATO | (1) ANTES (2.56.0): «Cancion_ANTES»: si (debe ser: dato) | tarjeta: «Cancion_ANTES» — «Artista_ANTES» · bc / Música · suena · carátula no
+BIEN | (2) ARREGLO, canción: «Cancion_USB»: si (debe ser: si) | tarjeta: «Cancion_USB» — «Artista_USB» · nwdm / Música · suena · carátula no
+BIEN | (2) ARREGLO, artista: «Artista_USB»: si (debe ser: si) | tarjeta: «Cancion_USB» — «Artista_USB» · nwdm / Música · suena · carátula no
+BIEN | (2) sin la extensión del archivo: «Cancion_USB.mp3»: no (debe ser: no) | tarjeta: «Cancion_USB» — «Artista_USB» · nwdm / Música · suena · carátula no
+BIEN | (2) ARREGLO, botones: 0 1 2 (debe ser 0 1 2)
+BIEN | (2) suena la USB: el Bluetooth no la tapa: «Cancion_USB»: si (debe ser: si) | tarjeta: «Cancion_USB» — «Artista_USB» · nwdm / Música · suena · carátula no
+BIEN | (2) título de las etiquetas del archivo: «Titulo Etiqueta»: si (debe ser: si) | tarjeta: «Titulo Etiqueta» — «Artista Etiqueta» · nwdm / Música · suena · carátula sí
+BIEN | (2) artista de las etiquetas del archivo: «Artista Etiqueta»: si (debe ser: si) | tarjeta: «Titulo Etiqueta» — «Artista Etiqueta» · nwdm / Música · suena · carátula sí
+BIEN | (2) al pausar la USB pasa al Bluetooth que acaba de avisar: «Cancion_NWD»: si (debe ser: si) | tarjeta: «Cancion_NWD» — «Artista_NWD» · bt / Bluetooth · pausa · carátula no
+BIEN | (2) la USB en pausa no le quita la tarjeta al Bluetooth: «Cancion_NWD»: si (debe ser: si) | tarjeta: «Cancion_NWD» — «Artista_NWD» · bt / Bluetooth · pausa · carátula no
+BIEN | (2) sin avisos de tiempo queda la canción, en pausa: «Cancion_FIN»: si (debe ser: si) | tarjeta: «Cancion_FIN» — «Artista_FIN» · nwdm / Música · pausa · carátula no
+BIEN | (2) la app de fábrica se cerró: «Cancion_FIN»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+--------- beginning of main
+12-24 04:40:40.172  5341  5341 I NWDMFALSO: == nwdm botones ==
+12-24 04:40:41.740  5131  5131 I NWDMFALSO: com.nwd.android.music.ui: boton 0
+12-24 04:40:45.121  5131  5131 I NWDMFALSO: com.nwd.android.music.ui: boton 1
+12-24 04:40:48.394  5131  5131 I NWDMFALSO: com.nwd.android.music.ui: boton 2
+DATO | #162 ANTES (2.56.0): «Cancion_TW»: si (debe ser: dato) | tarjeta: «Cancion_TW» — «Celular_TW» · bt / Bluetooth · suena · carátula no
+BIEN | #162 ARREGLO: sigue la canción de la app que suena: «Cancion de la pantalla»: si (debe ser: si) | tarjeta: «Cancion de la pantalla» — «App de la pantalla» · ms / ZLINK5 · suena · carátula no
+BIEN | #162 el Bluetooth TW suena de verdad: entra como siempre: «Cancion_TW»: si (debe ser: si) | tarjeta: «Cancion_TW» — «Celular_TW» · bt / Bluetooth · suena · carátula no

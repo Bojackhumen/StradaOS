@@ -1,0 +1,3 @@
+12-24 04:35:31.111  2686  2686 I StradaBt: Al encender: ▶ a com.android.settings
+12-24 04:35:32.337  2686  2686 I StradaBt: Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+12-24 04:35:33.409  2686  2686 I StradaBt: Al encender: vuelta al inicio

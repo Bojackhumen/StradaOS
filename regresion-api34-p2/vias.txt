@@ -1,0 +1,4 @@
+--------- beginning of main
+12-24 04:27:55.056  2349  2392 W StradaVias: Overpass java.lang.Exception: HTTP 502
+12-24 04:28:56.984  2349  2538 W StradaVias: Overpass java.lang.Exception: HTTP 504
+12-24 04:31:23.648  2349  3032 W StradaVias: tesela 7061,6310 ERROR java.lang.Exception: HTTP 504

@@ -1,0 +1,48 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa TW: /tmp/tw-xt.apk
+/tmp/tw-xt.apk: 1 file pushed, 0 skipped. 76.8 MB/s (8605 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/tw-xt.apk
+Success
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa TW: /tmp/tw-bt.apk
+/tmp/tw-bt.apk: 1 file pushed, 0 skipped. 133.9 MB/s (8605 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/tw-bt.apk
+Success
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa de Z-Link: /tmp/pantalla.apk
+/tmp/pantalla.apk: 1 file pushed, 0 skipped. 125.9 MB/s (12701 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/pantalla.apk
+Success
+BIEN | ARREGLO (2.55.2, pantalla TW con app de la pantalla): app:siguiente app:anterior app:pausa app:play (debe ser app:siguiente app:anterior app:pausa app:play)
+BIEN | BLUETOOTH TW SONANDO: tw:25 (debe ser tw:25, como antes)
+BIEN | r2, APP QUE IGNORA LOS CONTROLES: ignora:siguiente tecla:87 (debe ser ignora:siguiente tecla:87)
+BIEN | r3, RECUERDA EL CAMINO Y PAUSA EXACTA: tecla:87 ignora:pausa tecla:127 (debe ser tecla:87 ignora:pausa tecla:127)
+BIEN | r3, LA APP QUEDÓ EN PAUSA: state=2 (debe ser state=2)
+BIEN | r4, PAUSA USA EL CAMINO QUE APRENDIÓ SIGUIENTE: ignora:siguiente tecla:87 tecla:127 (debe ser ignora:siguiente tecla:87 tecla:127)
+ANTES (2.55.1): tw:25 (sin el arreglo se va al servicio TW: tw:25)
+--------- beginning of main
+--------- beginning of system
+12-24 04:48:44.853  9503  9503 I TWFALSO : com.tw.service.xt: onBind
+12-24 04:49:59.315  9948  9948 I TWFALSO : == tw arreglo == 
+12-24 04:50:27.394 10126 10126 I TWFALSO : == tw bluetooth == 
+12-24 04:50:29.079  9503  9516 I TWFALSO : com.tw.service.xt: boton 25
+12-24 04:50:44.509 10231 10231 I TWFALSO : == tw ignora == 
+12-24 04:50:59.706 10301 10301 I TWFALSO : == tw recuerda == 
+12-24 04:51:16.854 10401 10401 I TWFALSO : == tw comparte == 
+12-24 04:51:43.159 10559 10559 I TWFALSO : == tw antes == 
+12-24 04:51:44.844  9503  9514 I TWFALSO : com.tw.service.xt: boton 25

@@ -1,0 +1,3 @@
+I/StradaBt( 1976): Al encender: ▶ a com.android.settings
+I/StradaBt( 1976): Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+I/StradaBt( 1976): Al encender: vuelta al inicio

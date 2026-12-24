@@ -1,0 +1,16 @@
+2026-12-24 04:58:35 · v2.56.0-prueba · Android 6.0 (API 23) · unknown Android SDK built for x86
+BLOQUEO: la pantalla de StradaOS no responde hace 8 s. Estaba en:
+    at android.media.ToneGenerator.release(Native Method)
+    at com.stradaos.launcher.Beep$3.run(Beep.java:83)
+    at android.os.Handler.handleCallback(Handler.java:739)
+    at android.os.Handler.dispatchMessage(Handler.java:95)
+    at android.os.Looper.loop(Looper.java:148)
+    at android.app.ActivityThread.main(ActivityThread.java:5417)
+    at java.lang.reflect.Method.invoke(Native Method)
+    at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:726)
+    at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:616)
+
+
+2026-12-24 04:58:37 · v2.56.0-prueba · Android 6.0 (API 23) · unknown Android SDK built for x86
+La pantalla de StradaOS volvió a responder.
+

@@ -1,0 +1,6 @@
+--------- beginning of main
+--------- beginning of system
+12-24 04:28:57.207  2686  2706 W StradaVias: Overpass java.net.SocketTimeoutException: timeout
+12-24 04:29:59.089  2686  3000 W StradaVias: Overpass java.lang.Exception: HTTP 504
+12-24 04:31:00.783  2686  3372 W StradaVias: Overpass java.lang.Exception: HTTP 504
+12-24 04:32:18.739  2686  3680 W StradaVias: tesela 7061,6310 ERROR java.lang.Exception: HTTP 502
