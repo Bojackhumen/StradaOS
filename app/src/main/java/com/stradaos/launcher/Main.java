@@ -352,7 +352,8 @@ public class Main extends Activity {
     private long lastBtConnect, lastBtOpen;
     /** Apps de fuente de fábrica: si pasan al frente, el sonido deja de ser Bluetooth. */
     static final String[] OTHER_SOURCES = {"com.clw.fmam", "com.clw.aux", "com.clw.dvd", "com.clw.video",
-        "com.autochips.dvdplayer", "com.autochips.ipodplayer", "com.android.music", "com.clw.music", "com.clw.media"};
+        "com.autochips.dvdplayer", "com.autochips.ipodplayer", "com.android.music", "com.clw.music", "com.clw.media",
+        "com.incall.apps.radio", "com.incall.apps.filemanager"};
 
     /** Pantallas Clinkway: StradaOS pasa el sonido a Bluetooth cuando el celular empieza a sonar. */
     private boolean btAutoOn() {
@@ -417,7 +418,12 @@ public class Main extends Activity {
         if (c != null) return ComponentName.unflattenFromString(c);
         ResolveInfo r = find("audio bluetooth|música bluetooth|musica bluetooth|bt music|bluetooth music|música bt|musica bt|a2dp",
                 "btmusic|bt.music|bt_music|btaudio|a2dp|bluetoothmusic|music.bt");
-        return r == null ? null : new ComponentName(r.activityInfo.packageName, r.activityInfo.name);
+        if (r != null) return new ComponentName(r.activityInfo.packageName, r.activityInfo.name);
+        if (IncallMusic.present) {
+            Intent li = getPackageManager().getLaunchIntentForPackage(IncallMusic.PKG);
+            if (li != null) return li.getComponent();
+        }
+        return null;
     }
 
     /** Abre la app de música Bluetooth un instante (para que tome el sonido) y regresa a donde estaba el usuario. */
@@ -2299,6 +2305,10 @@ public class Main extends Activity {
                 Boolean a = bt != null ? bt.a2dp() : null;
                 return a != null && a ? 2 : 1;
             }
+            if (IncallMusic.present) {
+                int st = IncallMusic.btState();
+                if (st >= 0) return st;
+            }
             android.bluetooth.BluetoothAdapter ad = android.bluetooth.BluetoothAdapter.getDefaultAdapter();
             if (ad == null) return -1;
             if (!ad.isEnabled()) return 0;
@@ -2335,6 +2345,25 @@ public class Main extends Activity {
 
     private void toggleBt() {
         if (clwBt) { openSlot(1); return; }
+        if (IncallMusic.present) {
+            int st = IncallMusic.btState();
+            if (st >= 0) {
+                if (st == 2) {
+                    new TB(this, dlg()).setTitle("¿Apagar el Bluetooth?")
+                        .setMessage("Se desconecta el celular (música y llamadas).")
+                        .setPositiveButton("Apagar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+                            if (IncallMusic.setBtPower(false)) { toast("Bluetooth apagado"); h.postDelayed(statusRefresh, 800); h.postDelayed(statusRefresh, 3000); }
+                            else openSlot(1);
+                        }})
+                        .setNegativeButton("Cancelar", null).show();
+                } else {
+                    boolean want = st == 0;
+                    if (IncallMusic.setBtPower(want)) { toast(want ? "Encendiendo el Bluetooth…" : "Bluetooth apagado"); h.postDelayed(statusRefresh, 800); h.postDelayed(statusRefresh, 3000); }
+                    else openSlot(1);
+                }
+                return;
+            }
+        }
         final android.bluetooth.BluetoothAdapter ad;
         try { ad = android.bluetooth.BluetoothAdapter.getDefaultAdapter(); } catch (Throwable e) { return; }
         if (ad == null) return;
@@ -13303,7 +13332,8 @@ public class Main extends Activity {
         "it.vfsfitvnm.vimusic", "app.vitune.android", "com.kapp.youtube.final"};
     static final String[] NAV_PKGS = {"com.waze", "com.google.android.apps.maps", "com.google.android.apps.mapslite", "com.sygic.aura",
         "net.osmand", "net.osmand.plus", "app.organicmaps", "com.mapswithme.maps.pro", "com.here.app.maps", "ru.yandex.yandexnavi",
-        "com.huawei.maps.app", "cz.seznam.mapy", "com.tomtom.gplay.navapp", "com.navitel", "com.magicearth.app"};
+        "com.huawei.maps.app", "cz.seznam.mapy", "com.tomtom.gplay.navapp", "com.navitel", "com.magicearth.app",
+        "com.neusoft.na.navigation", "com.autonavi.amapauto", "com.nng.igo.primong"};
 
     private String firstInstalled(String[] pkgs) {
         for (String p : pkgs) if (getPackageManager().getLaunchIntentForPackage(p) != null) return p;
@@ -13354,6 +13384,8 @@ public class Main extends Activity {
     private void openMusicApp() {
         if (notifHint && wantsNotifAccess()) { askNotifAccess(); return; }
         if (launchSaved("music_app")) return;
+        if ("incall_radio".equals(curOrigin) && IncallMusic.present && launchPkg(IncallMusic.RADIO_PKG)) return;
+        if ("incall".equals(curOrigin) && IncallMusic.present && launchPkg(IncallMusic.PKG)) return;
         if ("Android Auto".equals(curSource) && launchPkg(PKG_HUR)) return;
         if (SDK >= 21 && MediaWatcher.ZLINK_SRC.equals(curSource)) { String z = MediaWatcher.zlPkg(); if (z != null && launchPkg(z)) return; }
         if ("Bluetooth".equals(curSource)) { ComponentName cn = btMusicApp(); if (cn != null && launchComponent(cn)) return; }
@@ -14563,6 +14595,11 @@ public class Main extends Activity {
                 // 2.49 r3 (#127): música USB de las FYT (com.syu.music): sus propios comandos
                 if (!done && "unit".equals(curOrigin) && NowPlaying.fytMusicAt > 0
                         && SystemClock.elapsedRealtime() - NowPlaying.fytMusicAt < 60000) done = fytMusicCommand(which);
+                // Pantallas Changan / Coagent / Incall (com.incall.apps.music / .radio): botones por broadcast de fábrica
+                if (!done && IncallMusic.present && ("incall".equals(curOrigin) || "incall_radio".equals(curOrigin)
+                        || (curOrigin == null && !projectionActive()))) {
+                    done = IncallMusic.command(Main.this, which, Boolean.TRUE.equals(playingState), "incall_radio".equals(curOrigin));
+                }
                 if (!done && which == 0) done = startMusicApp();
                 if (!done && !sendBtCommand(code)) sendMediaKey(code);
                 h.postDelayed(new Runnable() { public void run() { updatePlayIcon(); } }, 600);
@@ -14609,6 +14646,7 @@ public class Main extends Activity {
         try {
             if (aaRunning()) return true;
             if (aaUsbState() == 1) return true;
+            if (IncallMusic.present && IncallMusic.carPlayActive()) return true;
             return !Projection.media.isEmpty();
         } catch (Throwable e) {
             return false;
@@ -15010,6 +15048,7 @@ public class Main extends Activity {
                 + "\n\n" + Hcn.report()
                 + "\n" + Tw.report() + (Tw.present ? "\n  StradaOS " + appVersion() : "")
                 + "\n" + FytBt.report()
+                + "\n" + IncallMusic.report()
                 + (Fyt.detect(this) ? "\nMúsica USB FYT (com.syu.music): " + NowPlaying.fytMusicGot + " avisos" + (NowPlaying.fytMusicAt > 0 ? ", el último hace " + ((SystemClock.elapsedRealtime() - NowPlaying.fytMusicAt) / 1000) + " s: " + NowPlaying.fytMusicLast : "") : "")
                 + "\nBluetooth del sistema (AVRCP): " + (NowPlaying.avrcpAt == 0 ? "ningún aviso"
                     : NowPlaying.avrcpCount + " avisos, el último hace " + ((SystemClock.elapsedRealtime() - NowPlaying.avrcpAt) / 1000)
@@ -15442,7 +15481,8 @@ public class Main extends Activity {
     static final String[] ACCENT_NAMES = {"StradaOS", "Rojo", "Naranja", "Amarillo", "Verde", "Turquesa", "Azul", "Morado", "Rosa", "Plata"};
     static final int[] ACCENT_COLORS = {0xFFFE3211, 0xFFE3262F, 0xFFFF7A1A, 0xFFF5B800, 0xFF2DBE6C, 0xFF14B8B0, 0xFF2F7CF6, 0xFF8E5CF7, 0xFFE8457C, 0xFF9AA3AF};
     static final String[] CARPLAY_PKGS = {"com.zjinnova.zlink", "com.zjinnova.zlink5", "com.autokit", "cn.manstep.phonemirrorBox",
-            "cn.manstep.phonemirrorBox.nomap", "com.suding.speedplay", "com.tlink.carplay", "com.syu.carlink", "com.carlinkit.autokit"};
+            "cn.manstep.phonemirrorBox.nomap", "com.suding.speedplay", "com.tlink.carplay", "com.syu.carlink", "com.carlinkit.autokit",
+            "com.coagent.carplay.ui", "com.allgo.app.androidauto"};
 
     private void rebuild() {
         builtW = 0;

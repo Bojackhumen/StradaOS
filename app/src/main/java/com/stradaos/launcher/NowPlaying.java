@@ -102,6 +102,17 @@ public class NowPlaying {
         f.addAction(Tw.SEND_ID3);
         boolean tw = Tw.check(ctx);
         if (tw) f.addAction(Tw.BT_CONNECTED);
+        // Pantallas Changan / Coagent / Incall (com.incall.apps.music / .radio): avisos propios + Settings.System (ver IncallMusic)
+        boolean incall = IncallMusic.check(ctx);
+        if (incall) {
+            f.addAction(IncallMusic.ACTION_UPDATE);
+            f.addAction(IncallMusic.ACTION_PLAYING_CHANGE);
+            f.addAction(IncallMusic.ACTION_PLAYSTATE);
+            f.addAction(IncallMusic.ACTION_META);
+            f.addAction(IncallMusic.ACTION_RADIO_UPDATE);
+            f.addAction(IncallMusic.ACTION_RADIO_PLAY);
+            f.addAction(IncallMusic.ACTION_RADIO_PAUSE);
+        }
         // Versión Play (targetSdk 36): desde Android 14 hay que decir que el receptor escucha a otras apps (los avisos
         // de música de la radio y de los reproductores no son del sistema); sin eso Android no lo registra
         try {
@@ -121,6 +132,9 @@ public class NowPlaying {
         if (NwdBt.check(ctx)) NwdBt.bind(ctx);
         active = this;
         if (FytBt.check(ctx)) FytBt.start(ctx, new FytBt.Listener() { public void onFytBt() { handleFytBt(); } });
+        if (incall) {
+            IncallMusic.start(ctx, new Listener() { public void onTrack(Track t) { emit(t); } });
+        }
     }
 
     /** 2.49: el NowPlaying que está escuchando (para FytMusicService). */
@@ -197,6 +211,7 @@ public class NowPlaying {
     public void stop() {
         if (active == this) active = null;
         FytBt.stop();
+        IncallMusic.stop();
         ui.removeCallbacks(twAsk);
         ui.removeCallbacks(twPause);
         if (registered) { try { ctx.unregisterReceiver(receiver); } catch (Throwable ignored) { } registered = false; }
@@ -212,6 +227,11 @@ public class NowPlaying {
                 String a = i.getAction();
                 for (String k : CASTS) if (k.equals(a)) { Projection.cast(a, x); return; }
                 if (NWD_ID3.equals(a) || NWD_ON.equals(a) || NWD_OFF.equals(a)) { handleNwd(a, x); return; }
+                if (IncallMusic.present && IncallMusic.isAction(a)) {
+                    Track it = IncallMusic.fromBroadcast(ctx, a, x);
+                    if (it != null) emit(it);
+                    return;
+                }
                 if (x == null) return;
                 if (handleVendor(a, x)) return;
                 if (AvrcpMeta.ACTION.equals(a) && android.os.Build.VERSION.SDK_INT >= 21 && handleAvrcp(x)) return;
