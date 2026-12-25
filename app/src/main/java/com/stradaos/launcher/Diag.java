@@ -91,6 +91,10 @@ public class Diag {
             bw.println(Hcn.report());
             bw.println(Tw.report());
             bw.println(IncallMusic.report());
+            if (IncallMusic.present) {
+                bw.println();
+                bw.println(IncallMusic.clusterProbe(c));
+            }
             bw.println("Volver a StradaOS al tocar Inicio: " + (NotifArt.guardOn(c) ? "activado" : "apagado")
                 + " · accesibilidad " + (NotifArt.running ? "activa" : "apagada") + " · veces " + NotifArt.guardCount
                 + " · launchers de fábrica " + NotifArt.otherHomes(c));

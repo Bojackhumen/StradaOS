@@ -4,14 +4,26 @@ import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Bitmap;
+import android.graphics.Point;
+import android.hardware.display.DisplayManager;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.SystemClock;
 import android.provider.Settings;
+import android.util.DisplayMetrics;
+import android.view.Display;
 
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileReader;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
+import java.net.Inet4Address;
+import java.net.InetAddress;
+import java.net.NetworkInterface;
+import java.util.Enumeration;
 import java.util.Locale;
 
 /**
@@ -41,6 +53,7 @@ final class IncallMusic {
     static final String PKG = "com.incall.apps.music";
     static final String RADIO_PKG = "com.incall.apps.radio";
     static final String BT_PHONE_PKG = "com.incall.apps.btphone";
+    static final String SETTING_PKG = "com.incall.apps.setting";
     static final String CARPLAY_PKG = "com.coagent.carplay.ui";
 
     static final String ACTION_UPDATE = "com.incall.apps.music.action.update";
@@ -580,5 +593,152 @@ final class IncallMusic {
                 + "\n  fuente: " + (src != null ? src : "n/d") + " · BT: " + btTxt
                 + " · CarPlay: " + (carPlayActive() ? "activo" : "no")
                 + (cmdSent > 0 ? " · botones enviados: " + cmdSent : "");
+    }
+
+    /**
+     * Sonda de hardware del tablero (instrument cluster): pantallas Android (HDMI/LVDS), framebuffers,
+     * ds949_ctrl, SettingManager, DualInteractiveManager, interfaces de red y CanManager. Solo lectura.
+     */
+    static String clusterProbe(Context c) {
+        if (!present) return "";
+        StringBuilder sb = new StringBuilder();
+        sb.append("=== Sonda de tablero Changan S302 ===\n");
+        // 1. Pantallas Android (DisplayManager)
+        sb.append("Displays (API ").append(Build.VERSION.SDK_INT).append("):\n");
+        if (Build.VERSION.SDK_INT >= 17) {
+            try {
+                DisplayManager dm = (DisplayManager) c.getSystemService(Context.DISPLAY_SERVICE);
+                if (dm != null) {
+                    Display[] all = dm.getDisplays();
+                    sb.append("  total=").append(all.length);
+                    Display[] pres = dm.getDisplays(DisplayManager.DISPLAY_CATEGORY_PRESENTATION);
+                    sb.append(" presentation=").append(pres.length).append('\n');
+                    for (Display d : all) {
+                        Point sz = new Point(), real = new Point();
+                        DisplayMetrics m = new DisplayMetrics();
+                        try { d.getSize(sz); } catch (Throwable ignored) { }
+                        try { d.getRealSize(real); } catch (Throwable ignored) { }
+                        try { d.getRealMetrics(m); } catch (Throwable ignored) { }
+                        sb.append("  #").append(d.getDisplayId())
+                          .append(" \"").append(d.getName()).append("\" ")
+                          .append(sz.x).append('x').append(sz.y)
+                          .append(" (real ").append(real.x).append('x').append(real.y).append(") ")
+                          .append(m.densityDpi).append("dpi ")
+                          .append(Math.round(d.getRefreshRate())).append("Hz flags=0x")
+                          .append(Integer.toHexString(d.getFlags()))
+                          .append(" valid=").append(d.isValid()).append('\n');
+                    }
+                }
+            } catch (Throwable e) {
+                sb.append("  error: ").append(e).append('\n');
+            }
+        }
+        // 2. SettingManager (clusterStatus, carType, customerId)
+        sb.append("SettingManager: ");
+        try {
+            Class<?> cls = Class.forName("com.incall.proxy.setting.SettingManager");
+            Object sm = cls.getMethod("getInstance").invoke(null);
+            Object cs = invokeOpt(sm, "getClusterStatus");
+            Object ct = invokeOpt(sm, "getCurCarType");
+            Object cid = invokeOpt(sm, "getCustomerId");
+            sb.append("clusterStatus=").append(cs).append(" carType=").append(ct).append(" customerId=").append(cid).append('\n');
+        } catch (Throwable e) {
+            sb.append("error ").append(e.getClass().getSimpleName()).append('\n');
+        }
+        // 3. DualInteractiveManager (versión, tema, métodos disponibles)
+        sb.append("DualInteractiveManager: ");
+        try {
+            Class<?> cls = Class.forName("com.incall.proxy.dualinteractive.DualInteractiveManager");
+            Object dm = cls.getMethod("getInstance").invoke(null);
+            sb.append("version=").append(invokeOpt(dm, "getClusterVersion"))
+              .append(" ipTheme=").append(invokeOpt(dm, "getIPTheme"))
+              .append(" autoTheme=").append(invokeOpt(dm, "getAutoTheme"))
+              .append(" autoFullScreen=").append(invokeOpt(dm, "getAutoFullScreen")).append('\n');
+            sb.append("  methods:");
+            for (Method m : cls.getDeclaredMethods()) sb.append(' ').append(m.getName());
+            sb.append('\n');
+        } catch (Throwable e) {
+            sb.append("error ").append(e.getClass().getSimpleName()).append('\n');
+        }
+        // 4. HDMI→LVDS (ds949_ctrl) y framebuffers (/sys/class/graphics/fb*)
+        sb.append("ds949_ctrl: ").append(readSysFile("/sys/class/mxc_hdmi/mxc_hdmi/ds949_ctrl")).append('\n');
+        sb.append("Framebuffers:\n");
+        for (int i = 0; i <= 5; i++) {
+            File dir = new File("/sys/class/graphics/fb" + i);
+            if (!dir.exists()) continue;
+            sb.append("  fb").append(i)
+              .append(" name=").append(readSysFile("/sys/class/graphics/fb" + i + "/name"))
+              .append(" size=").append(readSysFile("/sys/class/graphics/fb" + i + "/virtual_size"))
+              .append(" mode=").append(readSysFile("/sys/class/graphics/fb" + i + "/mode"))
+              .append(" blank=").append(readSysFile("/sys/class/graphics/fb" + i + "/blank")).append('\n');
+        }
+        // 5. Interfaces de red (para confirmar red Ethernet 192.168.2.x hacia el cluster)
+        sb.append("Network IPv4:");
+        try {
+            Enumeration<NetworkInterface> nis = NetworkInterface.getNetworkInterfaces();
+            while (nis != null && nis.hasMoreElements()) {
+                NetworkInterface ni = nis.nextElement();
+                Enumeration<InetAddress> addrs = ni.getInetAddresses();
+                while (addrs.hasMoreElements()) {
+                    InetAddress a = addrs.nextElement();
+                    if (a instanceof Inet4Address && !a.isLoopbackAddress()) {
+                        sb.append(' ').append(ni.getName()).append('=').append(a.getHostAddress());
+                    }
+                }
+            }
+        } catch (Throwable e) {
+            sb.append(" error ").append(e.getClass().getSimpleName());
+        }
+        sb.append('\n');
+        // 6. CanManager (señales disponibles desde CAN)
+        sb.append("CanManager:\n");
+        try {
+            Class<?> cls = Class.forName("com.incall.proxy.can.CanManager");
+            Object cm = cls.getMethod("getInstance").invoke(null);
+            sb.append("  power=").append(invokeOpt(cm, "getPowerStatus")).append('\n');
+            for (String m : new String[]{"getEcuInfo", "getCarComputerInfo", "getDoorInfo", "getTpmsInfo", "getAirConditionInfo", "getMaintainInfo"}) {
+                Object v = invokeOpt(cm, m);
+                sb.append("  ").append(m).append('=').append(v == null ? "null" : dumpFields(v)).append('\n');
+            }
+        } catch (Throwable e) {
+            sb.append("  error ").append(e.getClass().getSimpleName()).append('\n');
+        }
+        return sb.toString();
+    }
+
+    private static Object invokeOpt(Object target, String method) {
+        if (target == null) return "null";
+        try { return target.getClass().getMethod(method).invoke(target); }
+        catch (Throwable e) { return "err:" + e.getClass().getSimpleName(); }
+    }
+
+    private static String dumpFields(Object o) {
+        StringBuilder sb = new StringBuilder("{");
+        int n = 0;
+        for (Field f : o.getClass().getFields()) {
+            if (n >= 16) { sb.append("..."); break; }
+            try {
+                if (n++ > 0) sb.append(", ");
+                sb.append(f.getName()).append('=').append(f.get(o));
+            } catch (Throwable ignored) { }
+        }
+        return sb.append('}').toString();
+    }
+
+    private static String readSysFile(String path) {
+        BufferedReader br = null;
+        try {
+            File f = new File(path);
+            if (!f.exists()) return "(no existe)";
+            br = new BufferedReader(new FileReader(f));
+            String line = br.readLine();
+            if (line == null) return "(vacío)";
+            line = line.trim();
+            return line.length() > 120 ? line.substring(0, 120) : line;
+        } catch (Throwable e) {
+            return "(err:" + e.getClass().getSimpleName() + ")";
+        } finally {
+            try { if (br != null) br.close(); } catch (Throwable ignored) { }
+        }
     }
 }

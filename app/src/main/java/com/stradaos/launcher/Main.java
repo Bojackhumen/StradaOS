@@ -15049,6 +15049,7 @@ public class Main extends Activity {
                 + "\n" + Tw.report() + (Tw.present ? "\n  StradaOS " + appVersion() : "")
                 + "\n" + FytBt.report()
                 + "\n" + IncallMusic.report()
+                + (IncallMusic.present ? "\n\n" + IncallMusic.clusterProbe(this) : "")
                 + (Fyt.detect(this) ? "\nMúsica USB FYT (com.syu.music): " + NowPlaying.fytMusicGot + " avisos" + (NowPlaying.fytMusicAt > 0 ? ", el último hace " + ((SystemClock.elapsedRealtime() - NowPlaying.fytMusicAt) / 1000) + " s: " + NowPlaying.fytMusicLast : "") : "")
                 + "\nBluetooth del sistema (AVRCP): " + (NowPlaying.avrcpAt == 0 ? "ningún aviso"
                     : NowPlaying.avrcpCount + " avisos, el último hace " + ((SystemClock.elapsedRealtime() - NowPlaying.avrcpAt) / 1000)
@@ -19902,6 +19903,7 @@ public class Main extends Activity {
             else if (l.startsWith("ajustes") || l.startsWith("configuraci") || l.contains("settings") || pl.contains("setting")) score = 1;
             if (score > best) { best = score; vendor = r; }
         }
+        if (IncallMusic.present && launchPkg(IncallMusic.SETTING_PKG)) return;
         if (SDK >= 29) {
             if (vendor != null) { launch(vendor); return; }
             if (!aospVisible) {
@@ -19913,6 +19915,7 @@ public class Main extends Activity {
         try {
             startActivity(new Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (Throwable e) {
+            if (vendor != null) { launch(vendor); return; }
             toast("No se pudieron abrir los ajustes");
         }
     }

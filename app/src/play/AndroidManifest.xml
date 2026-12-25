@@ -63,10 +63,11 @@
         <!-- 2.55.1 (#157): Bluetooth de fábrica NWD (servicio de los botones) y su app «Musica BT» -->
         <package android:name="com.bt.bc03"/>
         <package android:name="com.nwd.bt.music"/>
-        <!-- Pantallas Changan / Coagent / Incall: apps de fábrica (música, radio, teléfono BT, CarPlay) -->
+        <!-- Pantallas Changan / Coagent / Incall: apps de fábrica (música, radio, teléfono BT, ajustes, CarPlay) -->
         <package android:name="com.incall.apps.music"/>
         <package android:name="com.incall.apps.radio"/>
         <package android:name="com.incall.apps.btphone"/>
+        <package android:name="com.incall.apps.setting"/>
         <package android:name="com.coagent.carplay.ui"/>
     </queries>
 
